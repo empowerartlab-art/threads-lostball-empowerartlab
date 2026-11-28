@@ -878,5 +878,15 @@
     "at": "2026-11-27T22:02:02.228Z",
     "threadsId": "17918261544559254",
     "note": "instagram mediaId stored in threadsId"
+  },
+  {
+    "postId": "ig-2026-11-29-prize",
+    "date": "2026-11-29",
+    "stage": "claimed",
+    "runId": "46194424117",
+    "runAttempt": "1",
+    "at": "2026-11-28T22:00:41.078Z",
+    "threadsId": null,
+    "note": null
   }
 ]
