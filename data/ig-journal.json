@@ -888,5 +888,15 @@
     "at": "2026-11-28T22:00:41.078Z",
     "threadsId": null,
     "note": null
+  },
+  {
+    "postId": "ig-2026-11-29-prize",
+    "date": "2026-11-29",
+    "stage": "published",
+    "runId": "46194424117",
+    "runAttempt": "1",
+    "at": "2026-11-28T22:01:25.504Z",
+    "threadsId": "18120550475027832",
+    "note": "instagram mediaId stored in threadsId"
   }
 ]
