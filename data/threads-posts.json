@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T12:01:04.405Z",
-  "count": 182,
+  "updatedAt": "2026-11-28T22:36:08.371Z",
+  "count": 183,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2476,6 +2476,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-11-28"
+    },
+    {
+      "sourceItemId": "lb-2026-11-29-morning-ja",
+      "threadsPostId": "17962665939070584",
+      "bodyEn": "Japanese post lb-2026-11-29-morning-ja, not posted in English.",
+      "bodyJa": "景品には、渡すときのひとことがあるといいと思っています。\n\n「このボールは、障がいのある方々が、1球ずつ手で磨いたものです」\n「売上の一部は、ひとりじゃないよプロジェクトに寄付されます」\n\n表彰式で、そう添えられる景品です。\n受け取った人が、次のラウンドで思い出してくれたらうれしいです。",
+      "pillar": "SOCIAL_CONTRIBUTION",
+      "category": "W1124_1129_MORNING_JA",
+      "postedAt": "2026-11-28T22:36:08.369Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/46197417917",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-11-29"
     }
   ]
 }
