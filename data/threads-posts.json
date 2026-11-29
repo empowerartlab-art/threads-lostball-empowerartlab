@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T03:36:15.305Z",
-  "count": 184,
+  "updatedAt": "2026-11-29T11:36:12.919Z",
+  "count": 185,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2503,6 +2503,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/46221052264",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-11-29"
+    },
+    {
+      "sourceItemId": "lb-2026-11-29-night-ja",
+      "threadsPostId": "18082763714724888",
+      "bodyEn": "Japanese post lb-2026-11-29-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n最後にボールを買ったのは、いつですか。\n\n・今月\n・3か月以内\n・半年以上前\n・もらってばかり\n\nコンペの景品や、いただきもので、\nしばらく買っていない方も多いと思います。\nボールは、人から人へ、よく渡る道具です。",
+      "pillar": "GOLF",
+      "category": "W1124_1129_NIGHT_JA",
+      "postedAt": "2026-11-29T11:36:12.917Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/46257999099",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-11-29"
     }
   ]
