@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T12:01:13.122Z",
-  "count": 186,
+  "updatedAt": "2026-11-29T22:36:05.420Z",
+  "count": 187,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2532,6 +2532,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-11-29"
+    },
+    {
+      "sourceItemId": "lb-2026-11-30-morning-ja",
+      "threadsPostId": "18091755407295510",
+      "bodyEn": "Japanese post lb-2026-11-30-morning-ja, not posted in English.",
+      "bodyJa": "ラウンドの次の日。\n\nバッグから出したボールを、洗面台で洗う。\nぬるま湯と、やわらかい布。\n芝の色が落ちて、白さが戻ってきます。\n\nきれいになったボールを並べると、\n次のラウンドが、少し近くなる気がします。\n\n使ったボール、洗っていますか。",
+      "pillar": "GOLF",
+      "category": "W1124_1130_MORNING_JA",
+      "postedAt": "2026-11-29T22:36:05.418Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/46318637111",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-11-30"
     }
   ]
 }
