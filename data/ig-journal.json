@@ -898,5 +898,15 @@
     "at": "2026-11-28T22:01:25.504Z",
     "threadsId": "18120550475027832",
     "note": "instagram mediaId stored in threadsId"
+  },
+  {
+    "postId": "ig-2026-11-30-wash",
+    "date": "2026-11-30",
+    "stage": "claimed",
+    "runId": "46315283824",
+    "runAttempt": "1",
+    "at": "2026-11-29T22:00:40.058Z",
+    "threadsId": null,
+    "note": null
   }
 ]
