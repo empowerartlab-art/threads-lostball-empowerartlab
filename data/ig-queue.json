@@ -824,5 +824,146 @@
     "approved": true,
     "approvedBy": "代表",
     "approvedAt": "2026-11-23T15:08:04.273Z"
+  },
+  {
+    "id": "ig-2026-12-01-1000years",
+    "date": "2026-12-01",
+    "pillar": "ENVIRONMENT",
+    "mediaType": "AI_VIDEO",
+    "video": "2026-12-01-1000years.mp4",
+    "cover": "2026-12-01-1000years-cover.jpg",
+    "shareToFeed": true,
+    "caption": "約1,000年。\n一説では、ゴルフボールが自然に還るまでに、それだけの時間がかかるとも言われています。\n\n池や林に残ったボールは、長いあいだ、そこにあります。\n\n私たちは、そのボールを、障がいのある方々が1球ずつ手で磨いて、もう一度コースへ戻しています。\n\n磨いたボールは、プロフィールのリンクから。\n\n#ゴルフ #ロストボール #ゴルフ好きな人と繋がりたい",
+    "verifiedFactIds": [
+      "golf-ball-decomposition-about-1000-years",
+      "lost-balls-end-up-in-ponds-and-forests",
+      "hand-polish-one-by-one",
+      "welfare-facility-users-do-the-work",
+      "welfare-facility-users-have-disabilities"
+    ],
+    "threadsDate": "2026-12-01",
+    "note": "2026-11-28 作成。リール（AI の映像）。最初の約2秒は文字だけの画面。BGM はパステルハウス。",
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-11-29T02:30:28.504Z"
+  },
+  {
+    "id": "ig-2026-12-02-ten",
+    "date": "2026-12-02",
+    "pillar": "WELFARE",
+    "mediaType": "AI_VIDEO",
+    "video": "2026-12-02-ten.mp4",
+    "cover": "2026-12-02-ten-cover.jpg",
+    "shareToFeed": true,
+    "caption": "10回。\n\n私たちのボールは、1セット10球。\n1球ずつ、人の手で状態を確かめて、磨いています。\nつまり、1セットで10回です。\n\n磨いているのは、就労継続支援の施設に通う、障がいのある方々です。\n\n10球ずつのセットは、プロフィールのリンクから。\n\n#ゴルフ #ロストボール #就労継続支援",
+    "verifiedFactIds": [
+      "product-sold-in-sets-of-10-balls",
+      "hand-polish-one-by-one",
+      "welfare-facility-users-do-the-work",
+      "welfare-facility-users-have-disabilities"
+    ],
+    "threadsDate": "2026-12-02",
+    "note": "2026-11-28 作成。リール（AI の映像）。最初の約2秒は文字だけの画面。BGM はパステルハウス。",
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-11-29T02:30:28.545Z"
+  },
+  {
+    "id": "ig-2026-12-03-sea",
+    "date": "2026-12-03",
+    "pillar": "ENVIRONMENT",
+    "mediaType": "AI_VIDEO",
+    "video": "2026-12-03-sea.mp4",
+    "cover": "2026-12-03-sea-cover.jpg",
+    "shareToFeed": true,
+    "caption": "約5万球。\n\n海外では、沿岸のゴルフ場まわりの海から、約5万球のゴルフボールが回収されたという研究報告があります。\n\nコースでなくなった1球が、どこへ行くのか。\nボールの行き先は、ほんとうにいろいろです。\n\n私たちは、ロストボールを1球ずつ手で磨いて、もう一度コースへ戻しています。\n\n手で磨いたボールは、プロフィールのリンクから。\n\n#ゴルフ #ロストボール #ゴルフ好きな人と繋がりたい",
+    "verifiedFactIds": [
+      "overseas-coastal-golf-course-ocean-study-50000-balls",
+      "hand-polish-one-by-one"
+    ],
+    "threadsDate": "2026-12-03",
+    "note": "2026-11-28 作成。リール（AI の映像）。最初の約2秒は文字だけの画面。BGM はパステルハウス。",
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-11-29T02:30:28.577Z"
+  },
+  {
+    "id": "ig-2026-12-04-check",
+    "date": "2026-12-04",
+    "pillar": "WELFARE",
+    "mediaType": "AI_VIDEO",
+    "video": "2026-12-04-check.mp4",
+    "cover": "2026-12-04-check-cover.jpg",
+    "shareToFeed": true,
+    "caption": "戻れないボールも、あります。\n\n拾い集められたボールの中には、傷や状態によって、もう一度売るのが難しいものもあります。\n\nだから、1球ずつ、手で状態を確かめる。\nそれが、いちばん大事な工程です。\n\n状態を確かめたボールは、プロフィールのリンクから。\n\n#ゴルフ #ロストボール #ゴルフ好きな人と繋がりたい",
+    "verifiedFactIds": [
+      "some-collected-balls-cannot-be-resold",
+      "hand-polish-one-by-one"
+    ],
+    "threadsDate": "2026-12-04",
+    "note": "2026-11-28 作成。リール（AI の映像）。最初の約2秒は文字だけの画面。BGM はパステルハウス。",
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-11-29T02:30:28.605Z"
+  },
+  {
+    "id": "ig-2026-12-05-set",
+    "date": "2026-12-05",
+    "pillar": "SOCIAL_CONTRIBUTION",
+    "mediaType": "PRODUCT_PHOTO",
+    "video": "2026-12-05-set.mp4",
+    "cover": "2026-12-05-set-cover.jpg",
+    "shareToFeed": true,
+    "caption": "1セット、10球。\n\n私たちのロストボールは、10球ずつのセットです。\n賞ごとに分けやすい数なので、コンペの景品にも使えます。\n\n1球ずつ、障がいのある方々が手で磨いたボール。\n表彰式で、そのひとことを添えられます。\n\n景品に使えるセットは、プロフィールのリンクから。\n\n#ゴルフコンペ #コンペ景品 #ロストボール",
+    "verifiedFactIds": [
+      "product-sold-in-sets-of-10-balls",
+      "hand-polish-one-by-one",
+      "welfare-facility-users-do-the-work",
+      "welfare-facility-users-have-disabilities"
+    ],
+    "threadsDate": "2026-12-05",
+    "note": "2026-11-28 作成。リール（実物の商品写真 assets/lost-ball-product/day7-product-photo.png を切り出して使用（描き足しなし））。最初の約2秒は文字だけの画面。BGM はパステルハウス。",
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-11-29T02:30:28.635Z"
+  },
+  {
+    "id": "ig-2026-12-06-sticker",
+    "date": "2026-12-06",
+    "pillar": "SOCIAL_CONTRIBUTION",
+    "mediaType": "BRAND_GRAPHIC",
+    "video": "2026-12-06-sticker.mp4",
+    "cover": "2026-12-06-sticker-cover.jpg",
+    "shareToFeed": true,
+    "caption": "ハートでできた、ピンクの木。\n\n私たちが販売するボールには、「ひとりじゃないよプロジェクト」のステッカーが付いてきます。\n木の下には、人や動物たちが描かれています。\n\n売上の一部は、このプロジェクトへ寄付されます。\n\nステッカー付きのボールは、プロフィールのリンクから。\n\n#ゴルフ #ロストボール #ひとりじゃないよプロジェクト",
+    "verifiedFactIds": [
+      "product-includes-pink-tree-sticker",
+      "donate-portion-to-hitori-janai-yo-project"
+    ],
+    "threadsDate": "2026-12-06",
+    "note": "2026-11-28 作成。リール（ステッカーの原画 assets/hitori-janai-yo-project/sticker-100x70mm-v2-original.png を無地の台紙に置いただけ（原画は加工なし））。最初の約2秒は文字だけの画面。BGM はパステルハウス。",
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-11-29T02:30:28.663Z"
+  },
+  {
+    "id": "ig-2026-12-07-21million",
+    "date": "2026-12-07",
+    "pillar": "ENVIRONMENT",
+    "mediaType": "AI_VIDEO",
+    "video": "2026-12-07-21million.mp4",
+    "cover": "2026-12-07-21million-cover.jpg",
+    "shareToFeed": true,
+    "caption": "約2,100万球。\n\n毎年、新たに自然の中へ残されるゴルフボールの数だとも言われています。\n\n池や林に消えた1球は、ひとつずつ見れば、ささやかな出来事。\nそれが積み重なると、こんな数字になります。\n\n私たちは、そのボールを1球ずつ手で磨いて、もう一度コースへ戻しています。\n\nもう一度コースへ戻るボールは、プロフィールのリンクから。\n\n#ゴルフ #ロストボール #ゴルフ好きな人と繋がりたい",
+    "verifiedFactIds": [
+      "estimated-21m-new-lost-balls-per-year",
+      "lost-balls-end-up-in-ponds-and-forests",
+      "hand-polish-one-by-one"
+    ],
+    "threadsDate": "2026-12-07",
+    "note": "2026-11-28 作成。リール（AI の映像）。最初の約2秒は文字だけの画面。BGM はパステルハウス。",
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-11-29T02:30:28.691Z"
   }
 ]

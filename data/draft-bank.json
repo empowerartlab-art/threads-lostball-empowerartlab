@@ -6542,15 +6542,15 @@
         "project-mission-reduce-lonely-children"
       ],
       "media": {
-        "type": "TEXT_ONLY",
+        "type": "BRAND_GRAPHIC",
         "required": false,
         "aiVisualAllowed": false,
-        "description": "テキストのみ。",
-        "altText": null,
+        "description": "ステッカーの原画を無地の台紙に置いた図（その日のリールの1枚と同じ・4:5）",
+        "altText": "無地の台紙に置かれた、ピンクの木の絵のステッカー。",
         "aiReferenceNote": null,
-        "path": null,
-        "approvedBy": null,
-        "approvedAt": null
+        "path": "assets/instagram/2026-12-06-sticker-post.jpg",
+        "approvedBy": "代表",
+        "approvedAt": "2026-11-29T02:30:47.000Z"
       },
       "targetDate": "2026-12-06",
       "approvedBy": "代表",
@@ -6660,15 +6660,15 @@
         "estimated-21m-new-lost-balls-per-year"
       ],
       "media": {
-        "type": "TEXT_ONLY",
+        "type": "AI_ASSISTED_VISUAL",
         "required": false,
-        "aiVisualAllowed": false,
-        "description": "テキストのみ。",
-        "altText": null,
-        "aiReferenceNote": null,
-        "path": null,
-        "approvedBy": null,
-        "approvedAt": null
+        "aiVisualAllowed": true,
+        "description": "その日の Instagram リールの1コマ（4:5）を使い回し",
+        "altText": "池や林のそばに、たくさんのゴルフボールが散らばっている情景。",
+        "aiReferenceNote": "2026-10-25 代表者決定：Threads・X の画像は週2本だけ、その日の Instagram リール（AI の映像）の1コマを 4:5 に切り出した静止画を使い回す。実際の商品・作業・出来事の証拠としては使わない（この投稿は一般的な情景・数字の話）。",
+        "path": "assets/instagram/2026-12-07-21million-post.jpg",
+        "approvedBy": "代表",
+        "approvedAt": "2026-11-29T02:30:47.000Z"
       },
       "targetDate": "2026-12-07",
       "approvedBy": "代表",
