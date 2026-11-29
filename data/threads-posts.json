@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T11:36:12.919Z",
-  "count": 185,
+  "updatedAt": "2026-11-29T12:01:13.122Z",
+  "count": 186,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2516,6 +2516,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/46257999099",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-11-29"
+    },
+    {
+      "sourceItemId": "lb-2026-11-29-night-en",
+      "threadsPostId": "17879052060583989",
+      "bodyEn": "When did you last buy golf balls?\n\nThis month. Within three months. More than half a year ago. I only ever get them as gifts.\n\nGolf balls change hands a lot: prizes at a competition, a sleeve from a friend, a box at the holidays. Plenty of golfers haven't paid for one in a long time.\n\nWhich one are you?",
+      "bodyJa": "最後にゴルフボールを買ったのはいつですか。今月、3か月以内、半年以上前、もらってばかり。ゴルフボールは、人から人へよく渡ります。コンペの景品、友人からの1スリーブ、季節の贈りもの。長いあいだ自分で買っていない人も、たくさんいます。あなたはどれですか。",
+      "pillar": "GOLF",
+      "category": "W1124_1129_NIGHT_EN",
+      "postedAt": "2026-11-29T12:01:13.120Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/46260008974",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-11-29"
     }
