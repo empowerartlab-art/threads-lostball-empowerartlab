@@ -918,5 +918,15 @@
     "at": "2026-11-29T22:01:22.633Z",
     "threadsId": "17925862185452259",
     "note": "instagram mediaId stored in threadsId"
+  },
+  {
+    "postId": "ig-2026-12-01-1000years",
+    "date": "2026-12-01",
+    "stage": "claimed",
+    "runId": "46522613368",
+    "runAttempt": "1",
+    "at": "2026-11-30T22:00:40.985Z",
+    "threadsId": null,
+    "note": null
   }
 ]
