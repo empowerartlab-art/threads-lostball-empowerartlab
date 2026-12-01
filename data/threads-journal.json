@@ -4093,5 +4093,18 @@
     "run": "morning",
     "lang": "ja",
     "slot": "morning"
+  },
+  {
+    "postId": "lb-2026-12-01-morning-ja",
+    "date": "2026-12-01",
+    "stage": "aborted",
+    "runId": "46633484048",
+    "runAttempt": "1",
+    "at": "2026-12-01T11:08:54.226Z",
+    "threadsId": null,
+    "note": "failed before anything could reach Threads (no publish call / container creation failed); nothing was published",
+    "run": "morning",
+    "lang": "ja",
+    "slot": "morning"
   }
 ]
