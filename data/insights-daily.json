@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "brand": "lostball",
-  "updatedAt": "2026-11-30T00:23:49.347Z",
+  "updatedAt": "2026-12-01T08:34:47.296Z",
   "accounts": {
     "threads": {
       "handle": "lost_ball_empowerartlab",
@@ -522,6 +522,17 @@
           "reposts": 0,
           "quotes": 0,
           "clicks": 0
+        },
+        {
+          "date": "2026-11-30",
+          "capturedAt": "2026-12-01T08:34:47.296Z",
+          "followers": null,
+          "views": null,
+          "likes": null,
+          "replies": null,
+          "reposts": null,
+          "quotes": null,
+          "clicks": null
         }
       ]
     },
@@ -996,6 +1007,16 @@
           "reach": 39,
           "views": 37,
           "profileViews": 0,
+          "follows": null
+        },
+        {
+          "date": "2026-11-30",
+          "capturedAt": "2026-12-01T08:34:47.296Z",
+          "followers": null,
+          "mediaCount": null,
+          "reach": null,
+          "views": null,
+          "profileViews": null,
           "follows": null
         }
       ]
@@ -5261,25 +5282,6 @@
       "lang": null,
       "capturedAt": "2026-11-30T00:23:49.347Z",
       "views": 21,
-      "reach": null,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "saves": null
-    },
-    {
-      "platform": "threads",
-      "postId": "17970479376138597",
-      "postedAt": "2026-10-01T11:05:25.000Z",
-      "permalink": "https://www.threads.com/@lost_ball_empowerartlab/post/Dd8wu1mFJRX",
-      "theme": "REUSE",
-      "slot": null,
-      "mediaType": "TEXT",
-      "lang": null,
-      "capturedAt": "2026-11-30T00:23:49.347Z",
-      "views": 5,
       "reach": null,
       "likes": 0,
       "replies": 0,
