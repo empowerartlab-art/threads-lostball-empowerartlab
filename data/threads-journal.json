@@ -4288,5 +4288,18 @@
     "run": "night_en",
     "lang": "en",
     "slot": "night"
+  },
+  {
+    "postId": "lb-2026-12-02-night-ja",
+    "date": "2026-12-02",
+    "stage": "claimed",
+    "runId": "46872702801",
+    "runAttempt": "1",
+    "at": "2026-12-02T11:35:59.002Z",
+    "threadsId": null,
+    "note": null,
+    "run": "night",
+    "lang": "ja",
+    "slot": "night"
   }
 ]
