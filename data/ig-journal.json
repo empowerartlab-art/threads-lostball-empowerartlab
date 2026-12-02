@@ -978,5 +978,15 @@
     "at": "2026-12-01T22:00:49.035Z",
     "threadsId": null,
     "note": "container step failed; nothing was published"
+  },
+  {
+    "postId": "ig-2026-12-03-sea",
+    "date": "2026-12-03",
+    "stage": "claimed",
+    "runId": "46931571430",
+    "runAttempt": "1",
+    "at": "2026-12-02T17:07:04.109Z",
+    "threadsId": null,
+    "note": null
   }
 ]
