@@ -1068,5 +1068,15 @@
     "at": "2026-12-04T10:51:56.340Z",
     "threadsId": null,
     "note": null
+  },
+  {
+    "postId": "ig-2026-12-04-check",
+    "date": "2026-12-04",
+    "stage": "aborted",
+    "runId": "47319860974",
+    "runAttempt": "1",
+    "at": "2026-12-04T10:51:59.316Z",
+    "threadsId": null,
+    "note": "container step failed; nothing was published"
   }
 ]
