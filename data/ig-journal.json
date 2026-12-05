@@ -1128,5 +1128,15 @@
     "at": "2026-12-05T22:00:38.743Z",
     "threadsId": null,
     "note": null
+  },
+  {
+    "postId": "ig-2026-12-06-sticker",
+    "date": "2026-12-06",
+    "stage": "aborted",
+    "runId": "47574366788",
+    "runAttempt": "1",
+    "at": "2026-12-05T22:00:41.289Z",
+    "threadsId": null,
+    "note": "container step failed; nothing was published"
   }
 ]
