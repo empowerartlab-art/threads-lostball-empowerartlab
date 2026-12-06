@@ -2136,5 +2136,300 @@
     "approved": true,
     "approvedBy": "代表",
     "approvedAt": "2026-11-28T07:28:02.498Z"
+  },
+  {
+    "id": "x-2026-12-08-morning",
+    "date": "2026-12-08",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "一説では、ゴルフボールが自然に還るまで約1,000年かかるとも言われています。池や林に見送った1球は、私たちよりずっと長く、そこにあるのかもしれません。数字にすると、ティーに置く1球の見え方がちょっと変わります。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-08-morning-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "golf-ball-decomposition-about-1000-years"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-08-noon",
+    "date": "2026-12-08",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "どっち派かお聞きします。下ろしたての新しいボールは、1番ホールからすぐ使う派か、池のないホールまで待つ派か。池越えが見えてくると、つい手が止まる人も多いはず。あなたの新しい1球は、どこで出番ですか。ポケットの中のボールを思い浮かべて、どうぞ。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-08-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-08-night",
+    "date": "2026-12-08",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "前回のラウンドで、ボールは何球なくしましたか。0球、1〜2球、3〜5球、6球以上。帰りの車の中で数え直した人もいるはず。一緒に回った仲間の数も、ぜひ。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-08-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-09-morning",
+    "date": "2026-12-09",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "年内のラウンドも、残りわずか。息が白くなる冬のティーグラウンドで、キズだらけの1球をそのまま使う人もいます。打ち納めに選ぶ最後の1球は、どれですか。今年いちばん長く使ったボールは、何ラウンド目でしょう。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-09-morning-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-09-noon",
+    "date": "2026-12-09",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "ゴルフコンペでもらって、うれしかった景品は何でしたか。食べ物、ゴルフ用品、ボール、日用品。名前を呼ばれて受け取った1つを、思い出してみてください。今も使っているものはありますか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-09-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-09-night",
+    "date": "2026-12-09",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "ゴルファーに聞きたい。なくしたボールは、何分まで探しますか。1分、3分、5分、見つかるまで。あと少しと粘る人も、さっと見切る人もいます。あなたはどちらでしょう。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-09-night-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "hand-polish-one-by-one"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-10-morning",
+    "date": "2026-12-10",
+    "slot": "morning",
+    "pillar": "WELFARE",
+    "text": "ロストボールを磨いているのは、就労継続支援の施設に通う障がいのある方々です。ボールを選ぶことは、その人たちの働く場と社会参加につながっています。1球ずつの手仕事が、次のラウンドへ戻っていきます。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-10-morning-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "purchase-supports-work-and-participation",
+      "welfare-facility-users-do-the-work",
+      "welfare-facility-users-have-disabilities",
+      "hand-polish-one-by-one"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-10-noon",
+    "date": "2026-12-10",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "どっち派でしょう。冬のラウンドは、いつもの片手グローブで通す派か、両手にはめる冬用グローブ派か。指先の冷えか、グリップの感触か、迷うところです。同じ組の仲間は、どちらでしょうか。指先が温まるころには後半のハーフです。あなたはどちらですか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-10-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-10-night",
+    "date": "2026-12-10",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "前の晩に、ボールへ印を入れる人はいますか。入れる、入れない、昔は入れた、印つきを買う。自分のボールだと分かるだけで、探すときの気持ちが少し楽になります。あなたの印は、どんな形でしょう。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-10-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-11-morning",
+    "date": "2026-12-11",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "日本のロストボールを再利用して、1球ずつ手で磨いています。手に取ったその1球は、どこかのコースでだれかが見送ったものかもしれません。ティーにのせる前に、来た道を少しだけ想像してみてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-11-morning-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "reuse-lost-balls-from-japan",
+      "hand-polish-one-by-one"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-11-noon",
+    "date": "2026-12-11",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "コンペの景品で、「これはどう使おう」と迷ったものはありますか。ある、ない、笑い話になった、もらえるだけでうれしい。参加した人なら、きっと1つは浮かぶはず。あなたの思い出を、ぜひ。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-11-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-11-night",
+    "date": "2026-12-11",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "ゴルファーに聞きたい。ゴルフ歴は何年ですか。1年未満、1〜3年、4〜10年、11年以上。初めてまっすぐ飛んだ1球は、たいてい覚えているものです。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-11-night-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "product-sold-in-sets-of-10-balls",
+      "hand-polish-one-by-one"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-12-morning",
+    "date": "2026-12-12",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "土曜の朝、霜の残るフェアウェイを眺めながらティーグラウンドへ向かう。ポケットの中で今日の1球目を握りなおすと、気持ちが決まります。今日の最初のボールは、どれにしましたか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-12-morning-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-12-noon",
+    "date": "2026-12-12",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "どっち派かお聞きします。パットのラインは、しゃがんで低く構えて読む派か、立ったまま全体で読む派か。見る高さが違うだけで、芝の景色はずいぶん変わります。同じ組の仲間は、どちらでしたか。ライン通りに入ったかどうかは、また別の話です。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-12-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-12-night",
+    "date": "2026-12-12",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "ボールが足りなくなって、同じ組の人に借りたことはありますか。ある、ない、貸した側、予備を多めに持つ。ポケットの数を気にして回る日もあります。そっと1球渡された経験は、ありますか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-12-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-13-morning",
+    "date": "2026-12-13",
+    "slot": "morning",
+    "pillar": "SOCIAL_CONTRIBUTION",
+    "text": "売上の一部を寄付している「ひとりじゃないよプロジェクト」は、ひとりで寂しい思いをする子を減らしたい、という想いの活動です。子どもだけでなく、親のしんどさにも目を向けて、絵本もつくっています。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-13-morning-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "project-mission-reduce-lonely-children",
+      "project-also-supports-parents-hardships",
+      "project-made-picture-book",
+      "donate-portion-to-hitori-janai-yo-project"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-13-noon",
+    "date": "2026-12-13",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "どっち派でしょう。スタート前の練習は、打席で数球打つ派か、練習グリーンだけで済ませる派か。体をほぐしたい人と、距離感だけ合わせたい人。1日のはじまり方に、その人らしさが出ます。早めに着いて余裕を持つ人は、打席派かもしれません。あなたは、どちらですか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-13-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-13-night",
+    "date": "2026-12-13",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "ゴルファーに聞きたい。林で見知らぬボールを見つけたら、どうしますか。持って帰る、その場に戻す、近くの人に聞く、見なかったことにする。葉の間の白い光は、つい気になってしまいます。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-13-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-14-morning",
+    "date": "2026-12-14",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "年末の大掃除で、ゴルフバッグのポケットを空にする。折れたティー、スコアカードの切れ端、そして跡のついたボール。今年の1日1日が出てきます。いちばん印象に残っているホールは、どこでしたか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-14-morning-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-14-noon",
+    "date": "2026-12-14",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "コンペの景品は、全員に配るのがいいか、上位だけで十分か。全員にあるとうれしい、上位だけでいい、参加賞は軽く、盛り上がりが大事。もらう側の気持ちを、ぜひ教えてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-14-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-14-night",
+    "date": "2026-12-14",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "ゴルファーに聞きたい。前日のバッグの準備は、いつしますか。前の夜、当日の朝、数日前から入れっぱなし、ほとんどしない。ボールを数え、ティーを足す時間も、ラウンドの楽しみのうちです。景品に向く10球セットはプロフィールのリンクから。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-14-night-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "product-sold-in-sets-of-10-balls"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-06T05:59:18.007Z"
   }
 ]
