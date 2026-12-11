@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "brand": "lostball",
-  "updatedAt": "2026-12-10T07:40:42.853Z",
+  "updatedAt": "2026-12-11T09:16:43.196Z",
   "accounts": {
     "threads": {
       "handle": "lost_ball_empowerartlab",
@@ -621,6 +621,17 @@
           "reposts": null,
           "quotes": null,
           "clicks": null
+        },
+        {
+          "date": "2026-12-10",
+          "capturedAt": "2026-12-11T09:16:43.196Z",
+          "followers": null,
+          "views": null,
+          "likes": null,
+          "replies": null,
+          "reposts": null,
+          "quotes": null,
+          "clicks": null
         }
       ]
     },
@@ -1180,6 +1191,16 @@
         {
           "date": "2026-12-09",
           "capturedAt": "2026-12-10T07:40:42.853Z",
+          "followers": null,
+          "mediaCount": null,
+          "reach": null,
+          "views": null,
+          "profileViews": null,
+          "follows": null
+        },
+        {
+          "date": "2026-12-10",
+          "capturedAt": "2026-12-11T09:16:43.196Z",
           "followers": null,
           "mediaCount": null,
           "reach": null,
@@ -5224,44 +5245,6 @@
       "views": 213,
       "reach": null,
       "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "saves": null
-    },
-    {
-      "platform": "threads",
-      "postId": "18135136348657634",
-      "postedAt": "2026-10-11T20:02:25.000Z",
-      "permalink": "https://www.threads.com/@lost_ball_empowerartlab/post/DeXeIjDnydt",
-      "theme": "LOST_BALL_COLLECTION_METHODS",
-      "slot": null,
-      "mediaType": "TEXT",
-      "lang": "ja",
-      "capturedAt": "2026-11-30T00:23:49.347Z",
-      "views": 422,
-      "reach": null,
-      "likes": 0,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 0,
-      "saves": null
-    },
-    {
-      "platform": "threads",
-      "postId": "17966904876191856",
-      "postedAt": "2026-10-11T12:03:09.000Z",
-      "permalink": "https://www.threads.com/@lost_ball_empowerartlab/post/DeWnSTjEQ3V",
-      "theme": "ONE_BALL_CONNECTS_TO_SUPPORT",
-      "slot": null,
-      "mediaType": "TEXT",
-      "lang": "en",
-      "capturedAt": "2026-11-30T00:23:49.347Z",
-      "views": 84,
-      "reach": null,
-      "likes": 1,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
