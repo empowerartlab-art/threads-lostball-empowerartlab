@@ -6069,5 +6069,18 @@
     "run": "night_en",
     "lang": "en",
     "slot": "night"
+  },
+  {
+    "postId": "lb-2026-12-10-night-en",
+    "date": "2026-12-10",
+    "stage": "aborted",
+    "runId": "48716590433",
+    "runAttempt": "1",
+    "at": "2026-12-11T04:54:13.543Z",
+    "threadsId": null,
+    "note": "failed before anything could reach Threads (no publish call / container creation failed); nothing was published",
+    "run": "night_en",
+    "lang": "en",
+    "slot": "night"
   }
 ]
