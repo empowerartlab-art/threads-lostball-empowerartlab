@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T12:01:20.744Z",
-  "count": 190,
+  "updatedAt": "2026-12-12T11:36:14.688Z",
+  "count": 191,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2588,6 +2588,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-11-30"
+    },
+    {
+      "sourceItemId": "lb-2026-12-12-night-ja",
+      "threadsPostId": "17941175736411758",
+      "bodyEn": "Japanese post lb-2026-12-12-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\nラウンド中に、ボールが足りなくなって、借りたことはありますか。\n\n・ある\n・ない\n・貸した側\n・予備を多めに持つ\n\n最後のホールまで、ポケットの数を気にして回る日があります。\n同じ組の誰かが、そっと1球渡してくれる場面も。",
+      "pillar": "GOLF",
+      "category": "W1208_1212_NIGHT_JA",
+      "postedAt": "2026-12-12T11:36:14.687Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/48969415057",
+      "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-12"
     }
   ]
 }
