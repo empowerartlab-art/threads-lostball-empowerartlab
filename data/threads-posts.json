@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T11:57:39.014Z",
-  "count": 192,
+  "updatedAt": "2026-12-12T12:01:23.690Z",
+  "count": 193,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2615,6 +2615,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/48971340950",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-12"
+    },
+    {
+      "sourceItemId": "lb-2026-12-12-night-en",
+      "threadsPostId": "18007031324800602",
+      "bodyEn": "Have you ever run out of balls and had to borrow one?\n\nYes. Never. I was the lender. I always carry extras.\n\nSome days you play the last few holes counting what is left in your pocket. Then someone in the group quietly hands over a ball, and nobody mentions it again.\n\nWhich are you?",
+      "bodyJa": "ボールが足りなくなって、借りたことはありますか。ある、ない、貸した側、予備を多めに持つ。最後の数ホールで、ポケットの残りを数えながら回る日があります。そこで組の誰かがそっと1球渡してくれて、その話はもう出ません。あなたはどれですか。",
+      "pillar": "GOLF",
+      "category": "W1208_1212_NIGHT_EN",
+      "postedAt": "2026-12-12T12:01:23.688Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/48971653460",
+      "lang": "en",
+      "slot": "night",
       "targetDate": "2026-12-12"
     }
   ]
