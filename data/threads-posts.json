@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T12:01:23.690Z",
-  "count": 193,
+  "updatedAt": "2026-12-12T18:50:33.040Z",
+  "count": 194,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2629,6 +2629,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/48971653460",
       "lang": "en",
       "slot": "night",
+      "targetDate": "2026-12-12"
+    },
+    {
+      "sourceItemId": "lb-2026-12-12-noon-ja",
+      "threadsPostId": "17933263716184973",
+      "bodyEn": "Japanese post lb-2026-12-12-noon-ja, not posted in English.",
+      "bodyJa": "ゴルファーの、どっち派？\n\nグリーンでラインを読むときは、\n・しゃがんで、低い目線で見る派\n・立ったまま、全体を見る派\n\n同じ傾斜でも、見る高さで景色が変わります。\n後ろから見る人、横から見る人。\n組のみんなの姿勢に、それぞれのクセが出ます。\nその姿勢で見たラインが、ほんとうに入るかどうかは、また別の話です。\nあなたは、どちらですか。",
+      "pillar": "GOLF",
+      "category": "W1208_1212_NOON_JA",
+      "postedAt": "2026-12-12T18:50:33.038Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49012345216",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-12"
     }
   ]
