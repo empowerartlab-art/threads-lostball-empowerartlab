@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T18:50:33.040Z",
-  "count": 194,
+  "updatedAt": "2026-12-12T22:36:03.081Z",
+  "count": 195,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2644,6 +2644,20 @@
       "lang": "ja",
       "slot": "noon",
       "targetDate": "2026-12-12"
+    },
+    {
+      "sourceItemId": "lb-2026-12-13-morning-ja",
+      "threadsPostId": "17996359832863758",
+      "bodyEn": "Japanese post lb-2026-12-13-morning-ja, not posted in English.",
+      "bodyJa": "ロストボールが1球売れると、\nその売上の一部が「ひとりじゃないよプロジェクト」へ。\n\nひとりで寂しい思いをする子を減らしたい。\nそんな願いから、活動は続いています。\n\n親のしんどさにも目を向けて、\n絵本にして伝える取り組みもあります。\n\n打ち納めのボールが、だれかの支えにもなる。",
+      "pillar": "SOCIAL_CONTRIBUTION",
+      "category": "W1208_1213_MORNING_JA",
+      "postedAt": "2026-12-12T22:36:03.080Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49035179403",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-13"
     }
   ]
 }
