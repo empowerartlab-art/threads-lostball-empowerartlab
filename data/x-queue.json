@@ -2431,5 +2431,292 @@
     "approved": true,
     "approvedBy": "代表",
     "approvedAt": "2026-12-06T05:59:18.007Z"
+  },
+  {
+    "id": "x-2026-12-15-morning",
+    "date": "2026-12-15",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "コンペのお知らせが来たら、最初にどこを読みますか。開催日、会場、同じ組のメンバー、それとも賞品の欄。読む順番に、その人の楽しみ方がのぞく気がします。いちばん先に目が行くところを教えてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-15-morning-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-15-noon",
+    "date": "2026-12-15",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "表彰式で渡されるなら、抱えきれないほど大きな箱と、かばんにすっと入る小さな品、どちらがうれしいですか。盛り上がるのは前者、帰り道が楽なのは後者。電車で来た日は、答えが変わるかもしれません。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-15-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-15-night",
+    "date": "2026-12-15",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "いつもの仲間内とコンペ、同じコースでも固くなる場所がちがいます。スタートの1打、水の上を越える1打、ニアピンの短い1打、締めくくりの18番。あなたがいちばん深呼吸するのはどこですか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-15-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-16-morning",
+    "date": "2026-12-16",
+    "slot": "morning",
+    "pillar": "SOCIAL_CONTRIBUTION",
+    "text": "ロストボールの売上の一部は「ひとりじゃないよプロジェクト」に寄付しています。人と人の結びつきを大事にしている活動です。コンペで隣の席になった人と話がはずむ、そんな時間とも少し似ています。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-16-morning-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "project-values-human-connections",
+      "donate-portion-to-hitori-janai-yo-project"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-16-noon",
+    "date": "2026-12-16",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "ゴルフの景品を持ち帰った日、家の人の顔がぱっと明るくなったのは何のときでしたか。食べ物、飲み物、日用品。反応が薄かった品の話も歓迎です。一人暮らしの方は、自分が喜んだものをどうぞ。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-16-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-16-night",
+    "date": "2026-12-16",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "忘年ゴルフの予定は入っていますか。これから、すでに終えた、お誘い待ち、今年は見送り。幹事さんが景品を考えているなら、手で1球ずつ磨いたロストボールという選び方もあります。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-16-night-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "hand-polish-one-by-one"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-17-morning",
+    "date": "2026-12-17",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "パーティー会場の端に並ぶ景品の机。興味のない顔をして通りすぎながら、目だけはしっかり品定め。今日のスコアが散々でも、まだ楽しみが残っています。あなたは近くまで見に行くほうですか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-17-morning-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-17-noon",
+    "date": "2026-12-17",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "優勝には届かなくても、順位の巡り合わせでもらえる「とび賞」。当たった経験はありますか。一つちがいで逃した、毎回縁がない、そんな話も待っています。上手い下手を問わないのが、この賞のいいところです。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-17-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-17-night",
+    "date": "2026-12-17",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "コンペで初対面の人と組んだとき、最初のひと言は何ですか。空の様子、ゴルフを始めたきっかけ、相手の道具、それとも聞き役に回る。上がるころには昔からの知り合いみたい、という日もあります。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-17-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-18-morning",
+    "date": "2026-12-18",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "うちのロストボールには、ピンクの木のステッカーが付いてきます。「ひとりじゃないよプロジェクト」のしるしです。景品を開けた人が「この絵は何？」と気づいたら、そこから会話が始まるかもしれません。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-18-morning-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "product-includes-pink-tree-sticker"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-18-noon",
+    "date": "2026-12-18",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "一度だけ好きな賞を指名できるなら、優勝カップ、飛ばし自慢のドラコン、寄せの腕が光るニアピン、笑いを持っていくブービー。あなたが呼ばれたいのはどれですか。選んだわけも聞いてみたいです。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-18-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-18-night",
+    "date": "2026-12-18",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "ゴルフの朝、朝食はどうしていますか。出る前に自宅で、途中のコンビニ、サービスエリアに寄る、着いてからクラブハウスで。10球ずつのロストボールは景品にも使えます。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-18-night-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "product-sold-in-sets-of-10-balls"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-19-morning",
+    "date": "2026-12-19",
+    "slot": "morning",
+    "pillar": "ENVIRONMENT",
+    "text": "コースで見失ったボールは、拾われないまま池の中や林の奥に残ることがあります。カコンと木に当たって、それきり。今年いちばん惜しかった別れは、何番ホールでしたか。覚えている方、教えてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-19-morning-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "lost-balls-end-up-in-ponds-and-forests"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-19-noon",
+    "date": "2026-12-19",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "景品の渡し方で聞きたいです。品物がそのまま見えて、その場で「おお」となるのがいいか。包装されていて、開けるまでのお楽しみがいいか。あなたの好みと、印象に残った渡され方を教えてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-19-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-19-night",
+    "date": "2026-12-19",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "最終パットを終えたあと、頭にあるのは何ですか。自分の打数、ハンデを引いた順位、景品の行方、一緒に回った人の成績。集計を待つ時間は、ちょっとそわそわします。いちばん先に知りたいものをどうぞ。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-19-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-20-morning",
+    "date": "2026-12-20",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "今年参加したコンペをふり返ると、何が浮かびますか。順位はあいまいでも、隣で聞いた冗談や、別れ際の「次もぜひ」は覚えているもの。あなたの心に残った場面を、ひとつ分けてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-20-morning-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-20-noon",
+    "date": "2026-12-20",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "賞品がボールだった日。早速ティーに乗せますか、パット練習に回しますか、大事にしまいますか、それとも誰かに譲りますか。ふだんと違う銘柄だったときの扱いも、気になるところです。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-20-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-20-night",
+    "date": "2026-12-20",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "優勝でもブービーでも、突然マイクを向けられることがあります。「ありがとうございました」で切り抜ける、ひと笑いねらう、反省の弁、気配を消す。あなたはどの作戦でいきますか。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-20-night-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-21-morning",
+    "date": "2026-12-21",
+    "slot": "morning",
+    "pillar": "GOLF",
+    "text": "しばらく連絡していないゴルフ仲間はいませんか。「年明けにどう？」の短い一言で、また同じカートに乗る日ができるかもしれません。月曜の朝、顔が浮かんだ人がいたら、その人の話を聞かせてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-21-morning-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-21-noon",
+    "date": "2026-12-21",
+    "slot": "noon",
+    "pillar": "GOLF",
+    "text": "ゴルフ会の世話役をやったことがありますか。常連幹事、一回きり、辞退した、未経験。楽しい一日の陰には、組み合わせや景品を整える人がいます。やってみて分かったことがあれば、ぜひ教えてください。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-21-noon-ja",
+    "requiresVerifiedFact": false,
+    "verifiedFactIds": [],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
+  },
+  {
+    "id": "x-2026-12-21-night",
+    "date": "2026-12-21",
+    "slot": "night",
+    "pillar": "GOLF",
+    "text": "2027年のゴルフ、何を増やしたいですか。コースに出る日、練習する時間、コンペに顔を出す機会、それとも新しい仲間。年が明ける前に、ひとつ決めておくのも楽しそうです。10球セットはプロフィールのリンクから。 #ゴルフ",
+    "threadsItemId": "lb-2026-12-21-night-ja",
+    "requiresVerifiedFact": true,
+    "verifiedFactIds": [
+      "product-sold-in-sets-of-10-balls",
+      "hand-polish-one-by-one"
+    ],
+    "approved": true,
+    "approvedBy": "代表",
+    "approvedAt": "2026-12-12T07:28:52.086Z"
   }
 ]
