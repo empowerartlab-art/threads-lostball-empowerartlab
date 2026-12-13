@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T22:36:03.081Z",
-  "count": 195,
+  "updatedAt": "2026-12-13T03:36:08.516Z",
+  "count": 196,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2657,6 +2657,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49035179403",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-13"
+    },
+    {
+      "sourceItemId": "lb-2026-12-13-noon-ja",
+      "threadsPostId": "18122698897801058",
+      "bodyEn": "Japanese post lb-2026-12-13-noon-ja, not posted in English.",
+      "bodyJa": "ゴルファーの、どっち派？\n\nスタート前の練習は、\n・打席で、ボールを打つ派\n・練習グリーンだけで済ませる派\n\n朝いちばんの打席に並んで、少し体をほぐす人。\nグリーンの上で、距離感だけ合わせる人。\nどちらにも、その人なりの1日のはじまりがあります。\n早く着いて、時間に余裕を持つ人ほど、打席が好きなのかもしれません。\nあなたは、どちらですか。",
+      "pillar": "GOLF",
+      "category": "W1208_1213_NOON_JA",
+      "postedAt": "2026-12-13T03:36:08.514Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49062287507",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-13"
     }
   ]
