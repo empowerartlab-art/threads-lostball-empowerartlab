@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T03:36:08.516Z",
-  "count": 196,
+  "updatedAt": "2026-12-13T11:36:08.546Z",
+  "count": 197,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2671,6 +2671,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49062287507",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-13"
+    },
+    {
+      "sourceItemId": "lb-2026-12-13-night-ja",
+      "threadsPostId": "18356731822270071",
+      "bodyEn": "Japanese post lb-2026-12-13-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n林の中で、知らない人のボールを見つけたら、どうしますか。\n\n・持って帰る\n・その場に戻す\n・近くの人に聞いてみる\n・見なかったことにする\n\n白いものが葉のあいだに光っていると、つい近づいてしまいます。\nそのボールにも、打った人の1打がありました。",
+      "pillar": "GOLF",
+      "category": "W1208_1213_NIGHT_JA",
+      "postedAt": "2026-12-13T11:36:08.544Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49104590855",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-13"
     }
   ]
