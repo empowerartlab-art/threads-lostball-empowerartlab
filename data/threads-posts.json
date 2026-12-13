@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T11:36:08.546Z",
-  "count": 197,
+  "updatedAt": "2026-12-13T12:01:06.586Z",
+  "count": 198,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2684,6 +2684,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49104590855",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-13"
+    },
+    {
+      "sourceItemId": "lb-2026-12-13-night-en",
+      "threadsPostId": "18102095012117184",
+      "bodyEn": "You find a stranger's ball in the trees. What do you do?\n\nTake it home. Put it back. Ask the group whose it is. Pretend you never saw it.\n\nA white ball in the leaves is its own little puzzle. Someone hit it, someone looked for it, and then someone gave up. Where it goes next is up to whoever finds it.\n\nWhat would you do?",
+      "bodyJa": "林の中で、知らない人のボールを見つけました。どうしますか。持って帰る、元に戻す、組の人に聞く、見なかったことにする。葉のあいだの白いボールは、小さななぞです。だれかが打って、探して、あきらめました。次にどうなるかは、見つけた人しだいです。あなたならどうしますか。",
+      "pillar": "GOLF",
+      "category": "W1208_1213_NIGHT_EN",
+      "postedAt": "2026-12-13T12:01:06.585Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49106878713",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-13"
     }
