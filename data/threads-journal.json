@@ -6511,5 +6511,18 @@
     "run": "morning",
     "lang": "ja",
     "slot": "morning"
+  },
+  {
+    "postId": "lb-2026-12-14-morning-ja",
+    "date": "2026-12-14",
+    "stage": "published",
+    "runId": "49173361534",
+    "runAttempt": "1",
+    "at": "2026-12-13T22:36:11.543Z",
+    "threadsId": "18152537953568010",
+    "note": "threads post id stored in threadsId",
+    "run": "morning",
+    "lang": "ja",
+    "slot": "morning"
   }
 ]
