@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T03:36:16.151Z",
-  "count": 200,
+  "updatedAt": "2026-12-14T11:36:04.051Z",
+  "count": 201,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2727,6 +2727,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49206371108",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-14"
+    },
+    {
+      "sourceItemId": "lb-2026-12-14-night-ja",
+      "threadsPostId": "18033307160923931",
+      "bodyEn": "Japanese post lb-2026-12-14-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\nラウンドの前日、バッグの準備はいつしますか。\n\n・前の日の夜\n・当日の朝\n・数日前から入れっぱなし\n・ほとんど準備しない\n\nボールの数を確かめて、ティーを足して。\nコンペの景品に向く10球セットは、プロフィールのリンクから。",
+      "pillar": "GOLF",
+      "category": "W1208_1214_NIGHT_JA",
+      "postedAt": "2026-12-14T11:36:04.049Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49277034466",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-14"
     }
   ]
