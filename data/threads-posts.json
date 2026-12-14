@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T11:36:04.051Z",
-  "count": 201,
+  "updatedAt": "2026-12-14T12:01:07.079Z",
+  "count": 202,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2740,6 +2740,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49277034466",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-14"
+    },
+    {
+      "sourceItemId": "lb-2026-12-14-night-en",
+      "threadsPostId": "18050836670836798",
+      "bodyEn": "When do you pack your golf bag before a round?\n\nThe night before. The morning of. It never really gets unpacked. Hardly at all.\n\nCount the balls, add a few tees, check the glove, and zip up the pockets. For some people that small routine is half the fun of the round.\n\nWhen do you pack yours?",
+      "bodyJa": "ラウンドの前、バッグはいつ準備しますか。前の夜、当日の朝、入れっぱなし、ほとんどしない。ボールを数えて、ティーを足して、グローブを確かめて、ポケットを閉じる。その小さな習慣が、ラウンドの楽しみの半分だという人もいます。あなたはいつ準備しますか。",
+      "pillar": "GOLF",
+      "category": "W1208_1214_NIGHT_EN",
+      "postedAt": "2026-12-14T12:01:07.078Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49281258858",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-14"
     }
