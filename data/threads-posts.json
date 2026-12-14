@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T12:01:07.079Z",
-  "count": 202,
+  "updatedAt": "2026-12-14T22:36:12.938Z",
+  "count": 203,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2756,6 +2756,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-14"
+    },
+    {
+      "sourceItemId": "lb-2026-12-15-morning-ja",
+      "threadsPostId": "17960253165282207",
+      "bodyEn": "Japanese post lb-2026-12-15-morning-ja, not posted in English.",
+      "bodyJa": "コンペの案内が届くと、\nまず目が行く場所は、人それぞれです。\n\n・日にち\n・コース\n・組の顔ぶれ\n・賞の一覧\n\n予定表を開いて、日付に丸をつける。\nそれだけで、仕事の合間がちょっと明るくなる人もいそうです。\nあなたは、どこから読みますか。番号でも、ひとことでもどうぞ。",
+      "pillar": "GOLF",
+      "category": "W1215_1215_MORNING_JA",
+      "postedAt": "2026-12-14T22:36:12.937Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49410258664",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-15"
     }
   ]
 }
