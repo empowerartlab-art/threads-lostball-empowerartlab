@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T03:36:08.139Z",
-  "count": 204,
+  "updatedAt": "2026-12-15T11:36:08.902Z",
+  "count": 205,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2783,6 +2783,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49456212796",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-15"
+    },
+    {
+      "sourceItemId": "lb-2026-12-15-night-ja",
+      "threadsPostId": "18105120692392539",
+      "bodyEn": "Japanese post lb-2026-12-15-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\nコンペの日、いつもより力が入るのはどのホールですか。\n\n・朝いちばんの1番\n・池を越えるホール\n・ニアピンがかかったホール\n・最後の18番\n\n旗のそばに賞の目印が立っているだけで、\nいつものショートホールが別の場所に見えてきます。\nあなたの肩がかたくなるのは、どこでしょう。",
+      "pillar": "GOLF",
+      "category": "W1215_1215_NIGHT_JA",
+      "postedAt": "2026-12-15T11:36:08.900Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49530789166",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-15"
     }
   ]
