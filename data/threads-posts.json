@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T11:36:08.902Z",
-  "count": 205,
+  "updatedAt": "2026-12-15T12:01:17.509Z",
+  "count": 206,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2796,6 +2796,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49530789166",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-15"
+    },
+    {
+      "sourceItemId": "lb-2026-12-15-night-en",
+      "threadsPostId": "18164504473508526",
+      "bodyEn": "Which hole makes you nervous on competition day?\n\nThe first tee. The carry over water. The closest-to-the-pin par three. The eighteenth.\n\nA small prize marker next to the flag can turn a friendly short hole into something else entirely.\n\nPick yours.",
+      "bodyJa": "コンペの日に緊張するのはどのホールですか。1番ティー、池越え、ニアピンのかかったパー3、18番。旗の横に賞の目印があるだけで、気楽な短いホールがまるで別ものになります。あなたのホールを選んでください。",
+      "pillar": "GOLF",
+      "category": "W1215_1215_NIGHT_EN",
+      "postedAt": "2026-12-15T12:01:17.507Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49535037338",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-15"
     }
