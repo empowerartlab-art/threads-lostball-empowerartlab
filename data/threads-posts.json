@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T22:36:12.938Z",
-  "count": 203,
+  "updatedAt": "2026-12-15T03:36:08.139Z",
+  "count": 204,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2769,6 +2769,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49410258664",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-15"
+    },
+    {
+      "sourceItemId": "lb-2026-12-15-noon-ja",
+      "threadsPostId": "17891201439691443",
+      "bodyEn": "Japanese post lb-2026-12-15-noon-ja, not posted in English.",
+      "bodyJa": "ゴルファーの、どっち派？\n\nコンペでもらって帰るなら、\n・両手で抱える大きな景品\n・ポケットに入る小さな景品\n\n大きな箱は、名前を呼ばれた瞬間に会場がわきます。\n小さなものは、帰りの荷物が増えなくて助かります。\n車で来たか、電車で来たかでも、答えが変わりそうです。\nあなたなら、どちらを選びますか。",
+      "pillar": "GOLF",
+      "category": "W1215_1215_NOON_JA",
+      "postedAt": "2026-12-15T03:36:08.137Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49456212796",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-15"
     }
   ]
