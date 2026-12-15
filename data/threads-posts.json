@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T12:01:17.509Z",
-  "count": 206,
+  "updatedAt": "2026-12-15T22:36:17.326Z",
+  "count": 207,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2812,6 +2812,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-15"
+    },
+    {
+      "sourceItemId": "lb-2026-12-16-morning-ja",
+      "threadsPostId": "17869389333696183",
+      "bodyEn": "Japanese post lb-2026-12-16-morning-ja, not posted in English.",
+      "bodyJa": "コンペは、ふだん話さない人と\n半日を一緒に過ごす日でもあります。\n\n私たちが売上の一部を寄付している\n「ひとりじゃないよプロジェクト」も、\n人と人とのつながりを大切にする活動です。\n\n1球を選ぶことが、その応援になります。\n最近のコンペで、初めてゆっくり話せた人はいましたか。",
+      "pillar": "SOCIAL_CONTRIBUTION",
+      "category": "W1215_1216_MORNING_JA",
+      "postedAt": "2026-12-15T22:36:17.324Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49664735498",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-16"
     }
   ]
 }
