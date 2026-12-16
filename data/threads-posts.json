@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T11:36:05.308Z",
-  "count": 209,
+  "updatedAt": "2026-12-16T12:01:12.015Z",
+  "count": 210,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2852,6 +2852,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49787239093",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-16"
+    },
+    {
+      "sourceItemId": "lb-2026-12-16-night-en",
+      "threadsPostId": "18183418120451572",
+      "bodyEn": "Is there a year-end round on your calendar?\n\nStill coming up. Already played. Waiting for an invite. Not this year.\n\nIn Japan, some golf groups close the season with a \"bonenkai\" round, a get-together to see the old year off.\n\nWhere do you stand?",
+      "bodyJa": "年末のラウンドの予定はありますか。これから、もう回った、お誘い待ち、今年はなし。日本では、行く年を見送る集まりとして「忘年」ゴルフでシーズンを締めるグループもあります。あなたはどれですか。",
+      "pillar": "GOLF",
+      "category": "W1215_1216_NIGHT_EN",
+      "postedAt": "2026-12-16T12:01:12.014Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49791545263",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-16"
     }
