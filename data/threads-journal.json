@@ -6771,5 +6771,18 @@
     "run": "night",
     "lang": "ja",
     "slot": "night"
+  },
+  {
+    "postId": "lb-2026-12-16-night-ja",
+    "date": "2026-12-16",
+    "stage": "published",
+    "runId": "49787239093",
+    "runAttempt": "1",
+    "at": "2026-12-16T11:36:05.310Z",
+    "threadsId": "18082471406444782",
+    "note": "threads post id stored in threadsId",
+    "run": "night",
+    "lang": "ja",
+    "slot": "night"
   }
 ]
