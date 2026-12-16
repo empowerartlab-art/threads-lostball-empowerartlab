@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T12:01:12.015Z",
-  "count": 210,
+  "updatedAt": "2026-12-16T22:36:13.470Z",
+  "count": 211,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2868,6 +2868,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-16"
+    },
+    {
+      "sourceItemId": "lb-2026-12-17-morning-ja",
+      "threadsPostId": "18035722412685112",
+      "bodyEn": "Japanese post lb-2026-12-17-morning-ja, not posted in English.",
+      "bodyJa": "表彰式の前の、景品が並んだ机。\n\n気にしていないふりをしながら、\nつい横目で数えてしまう。\n「あれが当たったら、どこに置こう」\nそんなことまで考えはじめる人もいるかもしれません。\n\nスコアが崩れた日でも、\n何か当たるかもと思えば、席を立てなくなります。\nあなたは、並んだ景品をじっくり見るほうですか。",
+      "pillar": "GOLF",
+      "category": "W1215_1217_MORNING_JA",
+      "postedAt": "2026-12-16T22:36:13.468Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49922348237",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-17"
     }
   ]
 }
