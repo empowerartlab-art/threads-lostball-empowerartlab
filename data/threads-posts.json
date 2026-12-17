@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T12:01:12.340Z",
-  "count": 214,
+  "updatedAt": "2026-12-17T22:36:08.448Z",
+  "count": 215,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2924,6 +2924,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-17"
+    },
+    {
+      "sourceItemId": "lb-2026-12-18-morning-ja",
+      "threadsPostId": "18014025542783226",
+      "bodyEn": "Japanese post lb-2026-12-18-morning-ja, not posted in English.",
+      "bodyJa": "景品の袋を開けたら、\nボールと一緒にピンクの木のステッカー。\n\n「これは何の絵？」と聞かれたら、\nそこから「ひとりじゃないよプロジェクト」の話ができます。\n私たちのロストボールには、このステッカーが付きます。\n\n景品の中に、話のきっかけが入っている。\nそんな贈り方もいいなと思います。\nもらったら、どこに貼りますか。",
+      "pillar": "GOLF",
+      "category": "W1215_1218_MORNING_JA",
+      "postedAt": "2026-12-17T22:36:08.446Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50174360618",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-18"
     }
   ]
 }
