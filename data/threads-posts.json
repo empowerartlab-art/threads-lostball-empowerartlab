@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T11:36:07.745Z",
-  "count": 213,
+  "updatedAt": "2026-12-17T12:01:12.340Z",
+  "count": 214,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2908,6 +2908,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50043521409",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-17"
+    },
+    {
+      "sourceItemId": "lb-2026-12-17-night-en",
+      "threadsPostId": "17920091934512337",
+      "bodyEn": "You are paired with someone you have never met. What is your opening line?\n\nThe weather. How long they have played. Something about their clubs. Or you let them talk first.\n\nIt can feel a little stiff at the start and end in jokes by the back nine.\n\nWhat works for you?",
+      "bodyJa": "初対面の人と同じ組になりました。最初のひと言は？天気、ゴルフ歴、相手のクラブのこと、それとも相手が話すのを待つ。最初は少しかたくても、後半には冗談が出ていることがあります。あなたに合うのはどれですか。",
+      "pillar": "GOLF",
+      "category": "W1215_1217_NIGHT_EN",
+      "postedAt": "2026-12-17T12:01:12.339Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50047804060",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-17"
     }
