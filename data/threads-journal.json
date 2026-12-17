@@ -6849,5 +6849,18 @@
     "run": "noon",
     "lang": "ja",
     "slot": "noon"
+  },
+  {
+    "postId": "lb-2026-12-17-noon-ja",
+    "date": "2026-12-17",
+    "stage": "published",
+    "runId": "49968887852",
+    "runAttempt": "1",
+    "at": "2026-12-17T03:36:04.114Z",
+    "threadsId": "18145160572550957",
+    "note": "threads post id stored in threadsId",
+    "run": "noon",
+    "lang": "ja",
+    "slot": "noon"
   }
 ]
