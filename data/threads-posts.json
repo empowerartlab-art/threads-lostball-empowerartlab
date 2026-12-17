@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T03:36:04.112Z",
-  "count": 212,
+  "updatedAt": "2026-12-17T11:36:07.745Z",
+  "count": 213,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2895,6 +2895,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/49968887852",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-17"
+    },
+    {
+      "sourceItemId": "lb-2026-12-17-night-ja",
+      "threadsPostId": "18173582341478095",
+      "bodyEn": "Japanese post lb-2026-12-17-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n初めて会う人と同じ組になったら、何から話しますか。\n\n・天気やコースの話\n・どのくらいゴルフをしているか\n・持っているクラブの話\n・相手が話すのを待つ\n\n1番ティーでは少しぎこちなくても、\n後半には冗談を言い合っていることがあります。\nきっかけになった一言を教えてください。",
+      "pillar": "GOLF",
+      "category": "W1215_1217_NIGHT_JA",
+      "postedAt": "2026-12-17T11:36:07.743Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50043521409",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-17"
     }
   ]
