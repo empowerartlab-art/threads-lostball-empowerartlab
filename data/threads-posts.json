@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T22:36:08.448Z",
-  "count": 215,
+  "updatedAt": "2026-12-18T03:36:11.255Z",
+  "count": 216,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2937,6 +2937,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50174360618",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-18"
+    },
+    {
+      "sourceItemId": "lb-2026-12-18-noon-ja",
+      "threadsPostId": "18122560928605432",
+      "bodyEn": "Japanese post lb-2026-12-18-noon-ja, not posted in English.",
+      "bodyJa": "コンペでひとつだけ賞を取れるとしたら、どれにしますか。\n\n・優勝\n・ドラコン\n・ニアピン\n・ブービー\n\n堂々とねらう人もいれば、\n「取れたら笑える」でブービーを挙げる人もいそうです。\n景品の中身より、呼ばれ方で選ぶのもありです。\n理由もひとことあるとうれしいです。",
+      "pillar": "GOLF",
+      "category": "W1215_1218_NOON_JA",
+      "postedAt": "2026-12-18T03:36:11.253Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50218299094",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-18"
     }
   ]
