@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T11:36:06.450Z",
-  "count": 217,
+  "updatedAt": "2026-12-18T12:01:03.899Z",
+  "count": 218,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2964,6 +2964,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50286978924",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-18"
+    },
+    {
+      "sourceItemId": "lb-2026-12-18-night-en",
+      "threadsPostId": "18115606868105194",
+      "bodyEn": "Where do you eat breakfast on a golf morning?\n\nAt home. In the car, from a convenience store. At a highway rest stop. At the clubhouse.\n\nWhen the alarm goes off before sunrise, that first meal becomes part of the trip.\n\nTell us your spot.",
+      "bodyJa": "ゴルフの朝、朝食はどこで食べますか。家、コンビニで買って車の中、高速のサービスエリア、クラブハウス。日の出前に目覚ましが鳴る日は、最初の食事も道中の楽しみになります。あなたの場所を教えてください。",
+      "pillar": "GOLF",
+      "category": "W1215_1218_NIGHT_EN",
+      "postedAt": "2026-12-18T12:01:03.898Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50290825791",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-18"
     }
