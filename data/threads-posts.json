@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T03:36:11.255Z",
-  "count": 216,
+  "updatedAt": "2026-12-18T11:36:06.450Z",
+  "count": 217,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2951,6 +2951,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50218299094",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-18"
+    },
+    {
+      "sourceItemId": "lb-2026-12-18-night-ja",
+      "threadsPostId": "17960619123326188",
+      "bodyEn": "Japanese post lb-2026-12-18-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\nラウンドの日の朝ごはんは、どこで食べますか。\n\n・家で\n・コンビニで買って車で\n・高速のサービスエリアで\n・ゴルフ場のレストランで\n\n早起きの日は、食べる場所も楽しみのひとつです。\nコンペの景品に使える10球セットは、プロフィールのリンクから。",
+      "pillar": "GOLF",
+      "category": "W1215_1218_NIGHT_JA",
+      "postedAt": "2026-12-18T11:36:06.448Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50286978924",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-18"
     }
   ]
