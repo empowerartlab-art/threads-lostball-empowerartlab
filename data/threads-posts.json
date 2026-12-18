@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T12:01:03.899Z",
-  "count": 218,
+  "updatedAt": "2026-12-18T22:36:30.181Z",
+  "count": 219,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2980,6 +2980,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-18"
+    },
+    {
+      "sourceItemId": "lb-2026-12-19-morning-ja",
+      "threadsPostId": "18024716219953336",
+      "bodyEn": "Japanese post lb-2026-12-19-morning-ja, not posted in English.",
+      "bodyJa": "打った本人は覚えていても、\nボールのほうは帰ってこないことがあります。\n\nゴルフ場の池や林に消えたボールは、\n回収されないまま、そこに残ることがあるのです。\n\n水しぶきが上がった場所。\n枝に当たる音がした方角。\n今年のあなたの「帰らなかった1球」は、\nどのホールに置いてきましたか。",
+      "pillar": "ENVIRONMENT",
+      "category": "W1215_1219_MORNING_JA",
+      "postedAt": "2026-12-18T22:36:30.179Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50402846500",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-19"
     }
   ]
 }
