@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T12:01:29.696Z",
-  "count": 222,
+  "updatedAt": "2026-12-19T22:36:29.090Z",
+  "count": 223,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3036,6 +3036,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-19"
+    },
+    {
+      "sourceItemId": "lb-2026-12-20-morning-ja",
+      "threadsPostId": "18105343796656752",
+      "bodyEn": "Japanese post lb-2026-12-20-morning-ja, not posted in English.",
+      "bodyJa": "日曜の朝、\n今年のコンペをひとつ思い出してみる。\n\n順位はもう忘れたのに、\n誰かの空振りで起きた笑いや、\n帰りぎわの「また来年」は、\nなぜか残っていたりします。\n\n思い出に残るのは、スコアより人かもしれません。\n今年いちばん笑った場面は、どんなものでしたか。",
+      "pillar": "GOLF",
+      "category": "W1215_1220_MORNING_JA",
+      "postedAt": "2026-12-19T22:36:29.089Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50548658864",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-20"
     }
   ]
 }
