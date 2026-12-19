@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T22:36:30.181Z",
-  "count": 219,
+  "updatedAt": "2026-12-19T03:36:22.075Z",
+  "count": 220,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -2993,6 +2993,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50402846500",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-19"
+    },
+    {
+      "sourceItemId": "lb-2026-12-19-noon-ja",
+      "threadsPostId": "18649348144036020",
+      "bodyEn": "Japanese post lb-2026-12-19-noon-ja, not posted in English.",
+      "bodyJa": "ゴルファーの、どっち派？\n\nコンペの景品は、\n・もらった瞬間に中身が分かる\n・包みを開けるまで分からない\n\n見えていれば、呼ばれた人も周りもすぐ盛り上がれます。\n包んであれば、帰ってからもう一回楽しみがあります。\n外から振って中身を当てようとする人も、いるかもしれません。\nあなたはどちらですか。",
+      "pillar": "GOLF",
+      "category": "W1215_1219_NOON_JA",
+      "postedAt": "2026-12-19T03:36:22.073Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50438464874",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-19"
     }
   ]
