@@ -7044,5 +7044,18 @@
     "run": "morning",
     "lang": "ja",
     "slot": "morning"
+  },
+  {
+    "postId": "lb-2026-12-19-noon-ja",
+    "date": "2026-12-19",
+    "stage": "claimed",
+    "runId": "50438464874",
+    "runAttempt": "1",
+    "at": "2026-12-19T03:36:00.395Z",
+    "threadsId": null,
+    "note": null,
+    "run": "noon",
+    "lang": "ja",
+    "slot": "noon"
   }
 ]
