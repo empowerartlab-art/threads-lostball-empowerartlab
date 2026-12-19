@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T11:36:17.921Z",
-  "count": 221,
+  "updatedAt": "2026-12-19T12:01:29.696Z",
+  "count": 222,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3020,6 +3020,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50482458699",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-19"
+    },
+    {
+      "sourceItemId": "lb-2026-12-19-night-en",
+      "threadsPostId": "18477838678137777",
+      "bodyEn": "The last putt drops. What do you want to know first?\n\nYour own score. The standings after handicaps. Which prize is yours. How your group did.\n\nThat wait while the cards are added up has its own small buzz, even after a three-putt.\n\nYour pick?",
+      "bodyJa": "最後のパットが沈みました。まず知りたいのは何ですか。自分のスコア、ハンデを引いた順位、どの景品が自分のものか、同じ組の結果。3パットのあとでも、集計を待つ時間には小さなそわそわがあります。あなたはどれですか。",
+      "pillar": "GOLF",
+      "category": "W1215_1219_NIGHT_EN",
+      "postedAt": "2026-12-19T12:01:29.694Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50484702323",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-19"
     }
