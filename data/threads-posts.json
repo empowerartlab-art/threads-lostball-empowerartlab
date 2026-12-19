@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T03:36:22.075Z",
-  "count": 220,
+  "updatedAt": "2026-12-19T11:36:17.921Z",
+  "count": 221,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3007,6 +3007,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50438464874",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-19"
+    },
+    {
+      "sourceItemId": "lb-2026-12-19-night-ja",
+      "threadsPostId": "18030451850934133",
+      "bodyEn": "Japanese post lb-2026-12-19-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\nコンペが終わって、いちばん気になるのは何ですか。\n\n・自分のスコア\n・順位とハンデの結果\n・どの景品が当たるか\n・同じ組の人の結果\n\nお風呂に入りながら、あの3パットを思い返す。\nそれでも集計が出るまでは、少し期待してしまいます。\nあなたがまず知りたいのはどれでしょう。",
+      "pillar": "GOLF",
+      "category": "W1215_1219_NIGHT_JA",
+      "postedAt": "2026-12-19T11:36:17.920Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50482458699",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-19"
     }
   ]
