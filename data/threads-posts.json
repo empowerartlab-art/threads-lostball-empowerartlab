@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T22:36:29.090Z",
-  "count": 223,
+  "updatedAt": "2026-12-20T03:36:16.940Z",
+  "count": 224,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3049,6 +3049,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50548658864",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-20"
+    },
+    {
+      "sourceItemId": "lb-2026-12-20-noon-ja",
+      "threadsPostId": "18478368154189241",
+      "bodyEn": "Japanese post lb-2026-12-20-noon-ja, not posted in English.",
+      "bodyJa": "景品でゴルフボールをもらったら、いつ使いますか。\n\n・次のラウンドですぐ\n・まず練習グリーンで\n・しばらく棚に置いておく\n・ゴルフ仲間にあげる\n\nすぐ打ちたくなる人もいれば、\nもったいなくて箱のまま眺める人もいそうです。\n銘柄がいつもと違うときは、なおさら迷うかもしれません。",
+      "pillar": "GOLF",
+      "category": "W1215_1220_NOON_JA",
+      "postedAt": "2026-12-20T03:36:16.938Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50576380805",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-20"
     }
   ]
