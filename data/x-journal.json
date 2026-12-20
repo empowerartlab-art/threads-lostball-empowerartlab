@@ -4186,5 +4186,16 @@
     "threadsId": "2134411226927010163",
     "note": "x post id stored in threadsId",
     "slot": "morning"
+  },
+  {
+    "postId": "x-2026-12-20-noon",
+    "date": "2026-12-20",
+    "stage": "claimed",
+    "runId": "50574153349",
+    "runAttempt": "1",
+    "at": "2026-12-20T03:10:55.635Z",
+    "threadsId": null,
+    "note": null,
+    "slot": "noon"
   }
 ]
