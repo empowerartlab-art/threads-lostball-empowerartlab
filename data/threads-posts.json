@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T12:01:17.739Z",
-  "count": 226,
+  "updatedAt": "2026-12-20T22:36:15.778Z",
+  "count": 227,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3092,6 +3092,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-20"
+    },
+    {
+      "sourceItemId": "lb-2026-12-21-morning-ja",
+      "threadsPostId": "18138503275675352",
+      "bodyEn": "Japanese post lb-2026-12-21-morning-ja, not posted in English.",
+      "bodyJa": "年の瀬の月曜の朝。\n\n仕事の予定がぎっしり並ぶ中に、\nゴルフの約束がひとつあるだけで、\n今週の見え方が少し変わります。\n\nまだ予定がない人は、\n久しぶりの仲間に声をかけてみるのも手です。\n思いきって送った一通から、次の1日が決まることもあります。\n今いちばん一緒に回りたいのは、誰ですか。",
+      "pillar": "GOLF",
+      "category": "W1215_1221_MORNING_JA",
+      "postedAt": "2026-12-20T22:36:15.776Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50689371044",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-21"
     }
   ]
 }
