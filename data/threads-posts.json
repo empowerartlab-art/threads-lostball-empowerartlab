@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T11:36:05.784Z",
-  "count": 225,
+  "updatedAt": "2026-12-20T12:01:17.739Z",
+  "count": 226,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3076,6 +3076,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50619890728",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-20"
+    },
+    {
+      "sourceItemId": "lb-2026-12-20-night-en",
+      "threadsPostId": "18104908124396813",
+      "bodyEn": "Someone hands you the microphone at the awards party. Now what?\n\nA quick thank you. A joke. An excuse for your score. Hide before they call your name.\n\nA chatty player can suddenly run out of words.\n\nDo you have a go-to line?",
+      "bodyJa": "表彰パーティーでマイクを渡されました。さて、どうしますか。短いお礼、冗談、スコアの言い訳、呼ばれる前に隠れる。おしゃべりな人でも、急に言葉が出なくなることがあります。決まり文句はありますか。",
+      "pillar": "GOLF",
+      "category": "W1215_1220_NIGHT_EN",
+      "postedAt": "2026-12-20T12:01:17.737Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50622272088",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-20"
     }
