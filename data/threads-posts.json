@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T03:36:21.101Z",
-  "count": 228,
+  "updatedAt": "2026-12-21T11:36:09.806Z",
+  "count": 229,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3119,6 +3119,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50722203791",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-21"
+    },
+    {
+      "sourceItemId": "lb-2026-12-21-night-ja",
+      "threadsPostId": "18122959235113599",
+      "bodyEn": "Japanese post lb-2026-12-21-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n来年のゴルフで、ひとつ増やせるとしたら何ですか。\n\n・ラウンドの回数\n・練習の時間\n・コンペへの参加\n・一緒に回る仲間\n\n書き出してみると、来年の楽しみが少し見えてきます。\n手で磨いたロストボールの10球セットは、プロフィールのリンクから。",
+      "pillar": "GOLF",
+      "category": "W1215_1221_NIGHT_JA",
+      "postedAt": "2026-12-21T11:36:09.805Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50791803761",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-21"
     }
   ]
