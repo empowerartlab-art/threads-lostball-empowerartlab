@@ -7330,5 +7330,18 @@
     "run": "night_en",
     "lang": "en",
     "slot": "night"
+  },
+  {
+    "postId": "lb-2026-12-22-morning-ja",
+    "date": "2026-12-22",
+    "stage": "claimed",
+    "runId": "50915915529",
+    "runAttempt": "1",
+    "at": "2026-12-21T22:36:06.065Z",
+    "threadsId": null,
+    "note": null,
+    "run": "morning",
+    "lang": "ja",
+    "slot": "morning"
   }
 ]
