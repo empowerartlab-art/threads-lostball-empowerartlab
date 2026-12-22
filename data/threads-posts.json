@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T03:36:09.711Z",
-  "count": 232,
+  "updatedAt": "2026-12-22T11:36:16.139Z",
+  "count": 233,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3175,6 +3175,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/50964425217",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-22"
+    },
+    {
+      "sourceItemId": "lb-2026-12-22-night-ja",
+      "threadsPostId": "18108413933354952",
+      "bodyEn": "Japanese post lb-2026-12-22-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n「念のため、もう1球打ちます」\nこの暫定球を、1ラウンドに何回くらい打ちますか。\n\n・0回で終わる日が多い\n・1回か2回\n・3回以上\n・宣言する前に歩き出してしまう\n\n2球目にかぎって真ん中へ飛ぶ、\nあの現象の報告もお待ちしています。\nゼロの日は、ちょっと得した気分になりますね。",
+      "pillar": "GOLF",
+      "category": "W1222_1222_NIGHT_JA",
+      "postedAt": "2026-12-22T11:36:16.137Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51047272240",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-22"
     }
   ]
