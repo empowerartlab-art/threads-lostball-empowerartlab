@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T12:01:13.912Z",
-  "count": 234,
+  "updatedAt": "2026-12-22T22:36:34.146Z",
+  "count": 235,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3204,6 +3204,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-22"
+    },
+    {
+      "sourceItemId": "lb-2026-12-23-morning-ja",
+      "threadsPostId": "18124083281615435",
+      "bodyEn": "Japanese post lb-2026-12-23-morning-ja, not posted in English.",
+      "bodyJa": "クラブやシューズの手入れは、\n自分でするほうですか。\n\n私たちのロストボールは、\n就労継続支援施設の利用者が、\n1球ずつ手で状態を確かめながら磨いています。\n\n道具がきれいになると、次に使う日が待ち遠しくなるものです。\nあなたがまめに拭いている道具は何ですか。\n手入れはしない派の告白も歓迎です。",
+      "pillar": "WELFARE",
+      "category": "W1222_1223_MORNING_JA",
+      "postedAt": "2026-12-22T22:36:34.144Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51187901033",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-23"
     }
   ]
 }
