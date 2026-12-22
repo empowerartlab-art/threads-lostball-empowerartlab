@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T11:36:16.139Z",
-  "count": 233,
+  "updatedAt": "2026-12-22T12:01:13.912Z",
+  "count": 234,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3188,6 +3188,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51047272240",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-22"
+    },
+    {
+      "sourceItemId": "lb-2026-12-22-night-en",
+      "threadsPostId": "18116960903461388",
+      "bodyEn": "How often do you hit a provisional ball in one round?\n\nNot once. Once or twice. Three times or more.\n\nAnd why does the second ball so often fly straight down the middle?\n\nShare your number. Lucky you if the answer is zero on most days.",
+      "bodyJa": "1ラウンドで暫定球を何回打ちますか。0回、1〜2回、3回以上。そして、2球目にかぎって真ん中へ飛ぶのはなぜでしょう。あなたの回数を教えてください。ほとんどの日がゼロなら、うれしいですね。",
+      "pillar": "GOLF",
+      "category": "W1222_1222_NIGHT_EN",
+      "postedAt": "2026-12-22T12:01:13.910Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51051981022",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-22"
     }
