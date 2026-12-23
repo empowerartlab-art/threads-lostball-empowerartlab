@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T12:01:23.699Z",
-  "count": 238,
+  "updatedAt": "2026-12-23T22:36:13.807Z",
+  "count": 239,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3260,6 +3260,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-23"
+    },
+    {
+      "sourceItemId": "lb-2026-12-24-morning-ja",
+      "threadsPostId": "17907720126676091",
+      "bodyEn": "Japanese post lb-2026-12-24-morning-ja, not posted in English.",
+      "bodyJa": "クリスマスイブですね。\n人からもらったゴルフの物で、\n今もバッグに入っているものはありますか。\n\n・マーカー\n・タオル\n・ヘッドカバー\n・ボール\n\n使うたびに、くれた人の顔が浮かぶ。\nそんな小さな品がある方は、\n誰からの何なのか、さしつかえない範囲で聞かせてください。\n写真がなくても、言葉だけで十分です。",
+      "pillar": "GOLF",
+      "category": "W1222_1224_MORNING_JA",
+      "postedAt": "2026-12-23T22:36:13.805Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51454630726",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-24"
     }
   ]
 }
