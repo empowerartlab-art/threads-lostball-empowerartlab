@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T11:36:19.717Z",
-  "count": 237,
+  "updatedAt": "2026-12-23T12:01:23.699Z",
+  "count": 238,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3244,6 +3244,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51322309733",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-23"
+    },
+    {
+      "sourceItemId": "lb-2026-12-23-night-en",
+      "threadsPostId": "17923004715492091",
+      "bodyEn": "On which hole do you usually lose your first ball of the day?\n\nThe very first. Somewhere on the front nine. After the turn. Or it often survives the round.\n\nThe morning water hazard shows no mercy.\n\nA hole number is enough. Tell us if one hole keeps doing it to you.",
+      "bodyJa": "その日の最初の1球をなくすのは、たいてい何番ホールですか。いきなり1番、前半のうち、後半に入ってから、最後まで残ることが多い。朝の池は容赦がありません。番号だけでどうぞ。いつも同じホールでやられる方は、ぜひ教えてください。",
+      "pillar": "GOLF",
+      "category": "W1222_1223_NIGHT_EN",
+      "postedAt": "2026-12-23T12:01:23.697Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51326917115",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-23"
     }
