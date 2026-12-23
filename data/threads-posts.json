@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T03:36:23.821Z",
-  "count": 236,
+  "updatedAt": "2026-12-23T11:36:19.717Z",
+  "count": 237,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3231,6 +3231,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51239035822",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-23"
+    },
+    {
+      "sourceItemId": "lb-2026-12-23-night-ja",
+      "threadsPostId": "18142735264649347",
+      "bodyEn": "Japanese post lb-2026-12-23-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\nその日の最初の1球と別れるのは、だいたい何番ホールですか。\n\n・1番でいきなり\n・前半のうち\n・後半に入ってから\n・最後まで一緒のことが多い\n\n朝の池は、なぜか遠慮がありません。\n思い当たるホール番号を、数字だけでもどうぞ。\n苦い思い出ほど、よく覚えているものです。",
+      "pillar": "GOLF",
+      "category": "W1222_1223_NIGHT_JA",
+      "postedAt": "2026-12-23T11:36:19.715Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51322309733",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-23"
     }
   ]
