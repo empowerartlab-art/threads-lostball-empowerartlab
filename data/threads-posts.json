@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T22:36:34.146Z",
-  "count": 235,
+  "updatedAt": "2026-12-23T03:36:23.821Z",
+  "count": 236,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3217,6 +3217,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51187901033",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-23"
+    },
+    {
+      "sourceItemId": "lb-2026-12-23-noon-ja",
+      "threadsPostId": "18667695817016178",
+      "bodyEn": "Japanese post lb-2026-12-23-noon-ja, not posted in English.",
+      "bodyJa": "グリーンの上の話です。どっち派？\n\n・マークしたら毎回ボールを拭く\n・泥や草がついたときだけ拭く\n\n拭くことで気持ちを落ち着ける人もいれば、\nそのまま置いて、すぐ構えたい人もいます。\n朝露の日だけは拭く、という声もありそうです。\nあなたのいつもの手順を教えてください。\n寒い季節だけ変える方もいそうです。",
+      "pillar": "GOLF",
+      "category": "W1222_1223_NOON_JA",
+      "postedAt": "2026-12-23T03:36:23.820Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51239035822",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-23"
     }
   ]
