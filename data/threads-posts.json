@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T22:36:13.807Z",
-  "count": 239,
+  "updatedAt": "2026-12-24T03:36:23.309Z",
+  "count": 240,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3273,6 +3273,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51454630726",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-24"
+    },
+    {
+      "sourceItemId": "lb-2026-12-24-noon-ja",
+      "threadsPostId": "18045209513853422",
+      "bodyEn": "Japanese post lb-2026-12-24-noon-ja, not posted in English.",
+      "bodyJa": "もしコンペの景品を1つ選ぶ役になったら、\n何を基準にしますか。\n\n・自分がもらってうれしいもの\n・誰にでも喜ばれそうなもの\n・開けたときに笑いが起きるもの\n・持ち帰りやすいもの\n\n選んだ経験がなくても大丈夫です。\n「これは外さない」と思う一品があれば、\nあわせて教えてください。\nゴルフをしない人に喜ばれる視点も大事かもしれません。",
+      "pillar": "GOLF",
+      "category": "W1222_1224_NOON_JA",
+      "postedAt": "2026-12-24T03:36:23.308Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51501697664",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-24"
     }
   ]
