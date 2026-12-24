@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T11:36:11.178Z",
-  "count": 241,
+  "updatedAt": "2026-12-24T12:01:25.638Z",
+  "count": 242,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3300,6 +3300,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51576590226",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-24"
+    },
+    {
+      "sourceItemId": "lb-2026-12-24-night-en",
+      "threadsPostId": "18656419702028288",
+      "bodyEn": "Have you ever lost sight of a white ball on brown winter grass?\n\nOften. Sometimes. Switched to a colored ball. I rarely play in winter.\n\nYou watched it land, and then it simply blended in.\n\nHow do you track yours? A colored ball, a marker in your mind, or a friend's sharp eyes?",
+      "bodyJa": "冬の枯れ芝で白いボールを見失ったことはありますか。よくある、たまに、色つきに替えた、冬はほとんど回らない。落ちるのを見たのに、景色にまぎれてしまう。どうやって追いかけていますか。色つきのボール、目印の記憶、それとも仲間の目が頼りですか。",
+      "pillar": "GOLF",
+      "category": "W1222_1224_NIGHT_EN",
+      "postedAt": "2026-12-24T12:01:25.636Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51580510149",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-24"
     }
