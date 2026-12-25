@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T11:36:15.814Z",
-  "count": 245,
+  "updatedAt": "2026-12-25T12:01:37.993Z",
+  "count": 246,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3356,6 +3356,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51778752816",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-25"
+    },
+    {
+      "sourceItemId": "lb-2026-12-25-night-en",
+      "threadsPostId": "17998085799120326",
+      "bodyEn": "Has a ball you had given up on ever turned up somewhere unexpected?\n\nBeside the cart path. In a bunker. Just inside the white stakes. Near the green.\n\n\"Found it!\" makes the whole group smile.\n\nTell us your best rescue story. Which hole was it, and who spotted it first?",
+      "bodyJa": "あきらめたボールが、思わぬ場所で見つかったことはありますか。カート道の脇、バンカー、OB杭の内側、グリーンの近く。「あった！」は組のみんなを笑顔にします。いちばんの生還話をどうぞ。何番ホールで、最初に見つけたのは誰でしたか。",
+      "pillar": "GOLF",
+      "category": "W1222_1225_NIGHT_EN",
+      "postedAt": "2026-12-25T12:01:37.991Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51781668085",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-25"
     }
