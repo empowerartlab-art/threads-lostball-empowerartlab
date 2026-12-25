@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T12:01:37.993Z",
-  "count": 246,
+  "updatedAt": "2026-12-25T22:36:17.418Z",
+  "count": 247,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3372,6 +3372,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-25"
+    },
+    {
+      "sourceItemId": "lb-2026-12-26-morning-ja",
+      "threadsPostId": "18124286024095222",
+      "bodyEn": "Japanese post lb-2026-12-26-morning-ja, not posted in English.",
+      "bodyJa": "冬のラウンドで、ポケットにいつも忍ばせるものは何ですか。\n\n・使い捨てカイロ\n・予備の手袋\n・のど飴やチョコ\n・特に何も入れない\n\n指先が冷えると、ティーを地面に差すのもひと苦労です。\nこれがあると最後までもつ、という\nあなたの冬の相棒を教えてください。\n家を出る前に入れ忘れて、後悔した物の話も歓迎です。",
+      "pillar": "GOLF",
+      "category": "W1222_1226_MORNING_JA",
+      "postedAt": "2026-12-25T22:36:17.416Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51858322489",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-26"
     }
   ]
 }
