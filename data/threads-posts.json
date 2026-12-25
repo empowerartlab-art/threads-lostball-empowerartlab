@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T22:36:13.012Z",
-  "count": 243,
+  "updatedAt": "2026-12-25T03:36:07.478Z",
+  "count": 244,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3329,6 +3329,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51679360318",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-25"
+    },
+    {
+      "sourceItemId": "lb-2026-12-25-noon-ja",
+      "threadsPostId": "18500927965129174",
+      "bodyEn": "Japanese post lb-2026-12-25-noon-ja, not posted in English.",
+      "bodyJa": "寒い日のボール選び、どっち派ですか。\n\n・冬は冬用に、やわらかめなどへ替える\n・一年じゅう同じ銘柄で通す\n\n打った手ごたえが季節で違う気がする人と、\n替えるほうが調子を崩すという人。\nどちらにも言い分がありそうです。\nあなたの冬の作戦を聞かせてください。\n手がかじかむ朝は、当たりの感触もいつもと違います。",
+      "pillar": "GOLF",
+      "category": "W1222_1225_NOON_JA",
+      "postedAt": "2026-12-25T03:36:07.477Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51718041732",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-25"
     }
   ]
