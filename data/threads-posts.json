@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T22:36:17.418Z",
-  "count": 247,
+  "updatedAt": "2026-12-26T03:36:15.402Z",
+  "count": 248,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3385,6 +3385,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51858322489",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-26"
+    },
+    {
+      "sourceItemId": "lb-2026-12-26-noon-ja",
+      "threadsPostId": "18152954713575034",
+      "bodyEn": "Japanese post lb-2026-12-26-noon-ja, not posted in English.",
+      "bodyJa": "年明けの新年コンペ。\n景品の机に並んでいたら、どちらにひかれますか。\n\n・紅白やお正月らしい、縁起を感じる品\n・季節に関係なく、ふだん使える品\n\n「今年はいいことがありそう」と思える景品も、\n毎週の生活で役に立つ景品も、捨てがたいところです。\nあなたの一票をどうぞ。\n選んだ理由も聞かせてください。",
+      "pillar": "GOLF",
+      "category": "W1222_1226_NOON_JA",
+      "postedAt": "2026-12-26T03:36:15.401Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51891223720",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-26"
     }
   ]
