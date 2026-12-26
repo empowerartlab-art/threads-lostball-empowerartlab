@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T11:36:26.295Z",
-  "count": 249,
+  "updatedAt": "2026-12-26T12:01:38.168Z",
+  "count": 250,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3412,6 +3412,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51941955983",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-26"
+    },
+    {
+      "sourceItemId": "lb-2026-12-26-night-en",
+      "threadsPostId": "18134240851894596",
+      "bodyEn": "Where do golf balls turn up outside your bag?\n\nThe car trunk. A jacket pocket. The front hall. The washing machine.\n\nOne little ball can bring back the whole day you played.\n\nWhat is the strangest place you have found one? Somewhere you did not expect to see it again?",
+      "bodyJa": "バッグの外だと、ボールはどこから出てきますか。車のトランク、上着のポケット、玄関、洗濯機。小さな1球が、回った日のことを思い出させることもあります。いちばん意外だった場所は？二度と見ないと思っていた場所から出てきたことはありますか。",
+      "pillar": "GOLF",
+      "category": "W1222_1226_NIGHT_EN",
+      "postedAt": "2026-12-26T12:01:38.167Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51944608826",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-26"
     }
