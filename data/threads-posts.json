@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T03:36:15.402Z",
-  "count": 248,
+  "updatedAt": "2026-12-26T11:36:26.295Z",
+  "count": 249,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3399,6 +3399,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51891223720",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-26"
+    },
+    {
+      "sourceItemId": "lb-2026-12-26-night-ja",
+      "threadsPostId": "18124249700585995",
+      "bodyEn": "Japanese post lb-2026-12-26-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\nバッグの外で、ゴルフボールが出てくる場所はどこですか。\n\n・車のトランク\n・上着のポケット\n・玄関や靴箱\n・洗濯機の中\n\n「こんなところに」と手に取ると、\n回った日のことまで思い出したりします。\nあなたの家の意外な発見場所を教えてください。\nいつのボールか分かる印があれば、なお懐かしいですね。",
+      "pillar": "GOLF",
+      "category": "W1222_1226_NIGHT_JA",
+      "postedAt": "2026-12-26T11:36:26.294Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/51941955983",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-26"
     }
   ]
