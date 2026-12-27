@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T22:36:31.344Z",
-  "count": 251,
+  "updatedAt": "2026-12-27T03:36:12.092Z",
+  "count": 252,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3441,6 +3441,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52018995495",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-27"
+    },
+    {
+      "sourceItemId": "lb-2026-12-27-noon-ja",
+      "threadsPostId": "17979881409173438",
+      "bodyEn": "Japanese post lb-2026-12-27-noon-ja, not posted in English.",
+      "bodyJa": "ボールのそろえ方、どっち派ですか。\n\n・箱でまとめて用意しておく\n・減ったら少しずつ足す\n\nまとめておけば、ラウンド前に慌てずにすみます。\n少しずつなら、そのときの気分で銘柄を選べます。\n玄関に何箱も積んである、という方もいるかもしれません。\nあなたはどちらですか。\n置き場所の工夫もあれば聞かせてください。",
+      "pillar": "GOLF",
+      "category": "W1222_1227_NOON_JA",
+      "postedAt": "2026-12-27T03:36:12.091Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52051432568",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-27"
     }
   ]
