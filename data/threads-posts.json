@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T03:36:12.092Z",
-  "count": 252,
+  "updatedAt": "2026-12-27T11:36:27.774Z",
+  "count": 253,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3455,6 +3455,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52051432568",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-27"
+    },
+    {
+      "sourceItemId": "lb-2026-12-27-night-ja",
+      "threadsPostId": "17894421336478787",
+      "bodyEn": "Japanese post lb-2026-12-27-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n今年の初めと比べて、手元のボールは増えましたか、減りましたか。\n\n・もらったり拾ったりで増えた\n・池と林に納めて減った\n・ほぼ変わらない\n・数えるのが怖い\n\nバッグの底をのぞけば、一年の戦いぶりが見えてきます。\nあなたの収支を聞かせてください。\n来年こそ減らさない、という宣言も受け付けます。",
+      "pillar": "GOLF",
+      "category": "W1222_1227_NIGHT_JA",
+      "postedAt": "2026-12-27T11:36:27.773Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52102482539",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-27"
     }
   ]
