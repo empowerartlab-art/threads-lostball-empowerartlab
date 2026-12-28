@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T03:36:20.326Z",
-  "count": 256,
+  "updatedAt": "2026-12-28T11:36:33.328Z",
+  "count": 257,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3511,6 +3511,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52217964660",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-28"
+    },
+    {
+      "sourceItemId": "lb-2026-12-28-night-ja",
+      "threadsPostId": "18216528610370953",
+      "bodyEn": "Japanese post lb-2026-12-28-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n2027年の最初の1球は、何番ホールまで一緒にいたいですか。\n\n・まずは1番を越えたい\n・ハーフまで\n・18番まで完走\n・池のないコースなら自信がある\n\n目標は小さくても大丈夫です。\n達成できたら、ぜひ報告してください。\n手で磨いたロストボールの10球セットは、プロフィールのリンクから。",
+      "pillar": "GOLF",
+      "category": "W1222_1228_NIGHT_JA",
+      "postedAt": "2026-12-28T11:36:33.326Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52286607568",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-28"
     }
   ]
