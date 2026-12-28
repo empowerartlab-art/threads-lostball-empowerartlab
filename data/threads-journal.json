@@ -8071,5 +8071,18 @@
     "run": "morning",
     "lang": "ja",
     "slot": "morning"
+  },
+  {
+    "postId": "lb-2026-12-29-morning-ja",
+    "date": "2026-12-29",
+    "stage": "published",
+    "runId": "52400341197",
+    "runAttempt": "1",
+    "at": "2026-12-28T22:36:13.657Z",
+    "threadsId": "18494847235115213",
+    "note": "threads post id stored in threadsId",
+    "run": "morning",
+    "lang": "ja",
+    "slot": "morning"
   }
 ]

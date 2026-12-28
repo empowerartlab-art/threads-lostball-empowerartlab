@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T12:01:14.020Z",
-  "count": 258,
+  "updatedAt": "2026-12-28T22:36:13.654Z",
+  "count": 259,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3540,6 +3540,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-28"
+    },
+    {
+      "sourceItemId": "lb-2026-12-29-morning-ja",
+      "threadsPostId": "18494847235115213",
+      "bodyEn": "Japanese post lb-2026-12-29-morning-ja, not posted in English.",
+      "bodyJa": "大掃除で、昔のスコアカードが出てきたら。\n\n・取っておく\n・思いきって処分する\n\nひどい数字の一枚ほど、\nなぜか捨てにくいことがあります。\n余白のメモに、その日の天気や\n同じ組の名前が残っていることも。\n良かった日の記録だけ残す、という方もいそうです。\nあなたはどちらですか。\n残す方は、しまい場所もどうぞ。\nひとことだけの返事でも大丈夫です。",
+      "pillar": "GOLF",
+      "category": "W1229_1229_MORNING_JA",
+      "postedAt": "2026-12-28T22:36:13.653Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52400341197",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-29"
     }
   ]
 }
