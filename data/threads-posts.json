@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T11:36:33.328Z",
-  "count": 257,
+  "updatedAt": "2026-12-28T12:01:14.020Z",
+  "count": 258,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3524,6 +3524,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52286607568",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-28"
+    },
+    {
+      "sourceItemId": "lb-2026-12-28-night-en",
+      "threadsPostId": "18133607443911608",
+      "bodyEn": "In 2027, how far do you hope your first ball will travel with you?\n\nPast the first hole. To the turn. The whole way to the eighteenth.\n\nA small goal is still a goal.\n\nWhich hole are you aiming for? We would love to hear your first goal of the new year.",
+      "bodyJa": "2027年の最初の1球と、どこまで一緒にいたいですか。1番を越える、ハーフまで、18番まで。小さな目標でも目標です。何番ホールを目指しますか。新しい年の最初の目標を、ぜひ聞かせてください。",
+      "pillar": "GOLF",
+      "category": "W1222_1228_NIGHT_EN",
+      "postedAt": "2026-12-28T12:01:14.019Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52290433876",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-28"
     }
