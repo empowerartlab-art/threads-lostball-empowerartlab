@@ -8032,5 +8032,18 @@
     "run": "night",
     "lang": "ja",
     "slot": "night"
+  },
+  {
+    "postId": "lb-2026-12-28-night-en",
+    "date": "2026-12-28",
+    "stage": "claimed",
+    "runId": "52290433876",
+    "runAttempt": "1",
+    "at": "2026-12-28T12:01:03.762Z",
+    "threadsId": null,
+    "note": null,
+    "run": "night_en",
+    "lang": "en",
+    "slot": "night"
   }
 ]
