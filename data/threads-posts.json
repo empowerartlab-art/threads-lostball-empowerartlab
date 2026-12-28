@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T22:36:16.194Z",
-  "count": 255,
+  "updatedAt": "2026-12-28T03:36:20.326Z",
+  "count": 256,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3497,6 +3497,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52182070717",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-28"
+    },
+    {
+      "sourceItemId": "lb-2026-12-28-noon-ja",
+      "threadsPostId": "17899673169621054",
+      "bodyEn": "Japanese post lb-2026-12-28-noon-ja, not posted in English.",
+      "bodyJa": "初打ちの日の1球目、どちらを使いますか。\n\n・この日のためにおろす、まっさらな1球\n・去年から使っている、なじみの1球\n\n年の始まりだから新しくしたい気持ちも、\n調子のよかった相棒を続けたい気持ちも分かります。\nげんをかつぐほうかどうかも、聞いてみたいです。\nあなたはどちらですか。\n選んだ色や銘柄があれば、そちらもどうぞ。",
+      "pillar": "GOLF",
+      "category": "W1222_1228_NOON_JA",
+      "postedAt": "2026-12-28T03:36:20.324Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52217964660",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-28"
     }
   ]
