@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T22:36:13.654Z",
-  "count": 259,
+  "updatedAt": "2026-12-29T03:36:25.613Z",
+  "count": 260,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3553,6 +3553,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52400341197",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-29"
+    },
+    {
+      "sourceItemId": "lb-2026-12-29-noon-ja",
+      "threadsPostId": "17966097150011654",
+      "bodyEn": "Japanese post lb-2026-12-29-noon-ja, not posted in English.",
+      "bodyJa": "自分がコンペの景品を選ぶ役なら。\n寒い時期の表彰式に、どちらを並べますか。\n\n・帰ったその日に体が温まる品\n　（鍋の食材、温かい飲み物など）\n・春のラウンドで出番がくる品\n　（帽子、薄手のタオルなど）\n\n今夜うれしいか、\n季節が変わってからうれしいか。\n選ぶ側になったつもりで、一票ください。\nほかに思いつく品があれば、それも。",
+      "pillar": "GOLF",
+      "category": "W1229_1229_NOON_JA",
+      "postedAt": "2026-12-29T03:36:25.611Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52442135858",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-29"
     }
   ]
