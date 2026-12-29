@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T12:01:10.875Z",
-  "count": 262,
+  "updatedAt": "2026-12-29T22:36:23.870Z",
+  "count": 263,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3596,6 +3596,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-29"
+    },
+    {
+      "sourceItemId": "lb-2026-12-30-morning-ja",
+      "threadsPostId": "18354366145253576",
+      "bodyEn": "Japanese post lb-2026-12-30-morning-ja, not posted in English.",
+      "bodyJa": "冬休み、家にいる時間のゴルフはどちらですか。\n\n・パターマットやタオルで素振り\n・クラブには触らず、しっかり休む\n\nこたつから出る気になれない日もあれば、\n掃除の手を止めて、つい一振りする日もあります。\n休むのも、次を楽しむための準備かもしれません。\nあなたはどちら寄りでしょう。\n正直な答えをお待ちしています。\n家ならではの練習法もどうぞ。",
+      "pillar": "GOLF",
+      "category": "W1229_1230_MORNING_JA",
+      "postedAt": "2026-12-29T22:36:23.868Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52628691884",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2026-12-30"
     }
   ]
 }
