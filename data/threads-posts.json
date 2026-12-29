@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T11:36:20.424Z",
-  "count": 261,
+  "updatedAt": "2026-12-29T12:01:10.875Z",
+  "count": 262,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3580,6 +3580,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52512029815",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-29"
+    },
+    {
+      "sourceItemId": "lb-2026-12-29-night-en",
+      "threadsPostId": "18032788253930289",
+      "bodyEn": "Which club did you reach for most this year?\n\nPutter. Driver. A mid iron. A wedge.\n\nWas it your most trusted friend, or the one you kept practising because it gave you trouble?\n\nOne word is enough.\n\nTell us if it has earned a place in your heart for next season.",
+      "bodyJa": "今年いちばん手にしたクラブはどれですか。パター、ドライバー、中ぐらいのアイアン、ウェッジ。頼れる相棒でしたか、それとも苦手で練習を重ねた一本でしたか。ひと言でどうぞ。来季もお気に入りになりそうかも教えてください。",
+      "pillar": "GOLF",
+      "category": "W1229_1229_NIGHT_EN",
+      "postedAt": "2026-12-29T12:01:10.874Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52515976033",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-29"
     }
