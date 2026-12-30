@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:36:26.470Z",
-  "count": 265,
+  "updatedAt": "2026-12-30T12:01:15.584Z",
+  "count": 266,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3636,6 +3636,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52741627037",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-30"
+    },
+    {
+      "sourceItemId": "lb-2026-12-30-night-en",
+      "threadsPostId": "18356082553254194",
+      "bodyEn": "Send one line to someone you played with this year. What would it say?\n\n\"Let's go again.\" \"Thanks for driving.\" \"Thanks for helping me search.\" \"I will beat you next time.\"\n\nWrite yours here, even if you might never say it out loud.\n\nNo names needed, just the words.",
+      "bodyJa": "今年一緒に回った人にひと言送るなら、何と書きますか。「また行こう」「運転ありがとう」「一緒に探してくれてありがとう」「次は勝つ」。面と向かっては言えなくても、ここに書いてみてください。名前は要りません、言葉だけで大丈夫です。",
+      "pillar": "GOLF",
+      "category": "W1229_1230_NIGHT_EN",
+      "postedAt": "2026-12-30T12:01:15.582Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52745499036",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-30"
     }
