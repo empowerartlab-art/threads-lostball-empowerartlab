@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:36:09.812Z",
-  "count": 269,
+  "updatedAt": "2026-12-31T12:01:18.601Z",
+  "count": 270,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3692,6 +3692,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52957389720",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2026-12-31"
+    },
+    {
+      "sourceItemId": "lb-2026-12-31-night-en",
+      "threadsPostId": "18003275745113525",
+      "bodyEn": "Out of 100, how would you score your golf this year?\n\nCount whatever you like: your scores, the fun you had, or simply that you kept playing.\n\nA number is all we need. Be kind or be strict.\n\nWhat would add a few points next time?\n\nHave a good New Year.",
+      "bodyJa": "今年のゴルフを100点満点で採点すると、何点ですか。スコアでも、楽しさでも、続けたことでも、何を数えても自由です。数字だけで大丈夫。甘めでも辛めでも。次は何があれば点が増えそうですか。よいお年を。",
+      "pillar": "GOLF",
+      "category": "W1229_1231_NIGHT_EN",
+      "postedAt": "2026-12-31T12:01:18.598Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52960721772",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-31"
     }
