@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T22:36:21.671Z",
-  "count": 267,
+  "updatedAt": "2026-12-31T03:36:15.360Z",
+  "count": 268,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3665,6 +3665,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52854227244",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2026-12-31"
+    },
+    {
+      "sourceItemId": "lb-2026-12-31-noon-ja",
+      "threadsPostId": "18005030004030371",
+      "bodyEn": "Japanese post lb-2026-12-31-noon-ja, not posted in English.",
+      "bodyJa": "景品を決める係を任されたら、\n自分が選ぶ役なら、どちらに寄せますか。\n\n・食べたり使ったりして、なくなる品\n・手元に長く残る品\n\nお菓子や洗剤は、置き場所に困りません。\nマグカップや小物は、\n見るたびにその日を思い出せます。\nどちらにも、贈る楽しさがあります。\nあなたの考えを聞かせてください。",
+      "pillar": "GOLF",
+      "category": "W1229_1231_NOON_JA",
+      "postedAt": "2026-12-31T03:36:15.358Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52894947149",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2026-12-31"
     }
   ]
