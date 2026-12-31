@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T03:36:15.360Z",
-  "count": 268,
+  "updatedAt": "2026-12-31T11:36:09.812Z",
+  "count": 269,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3679,6 +3679,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52894947149",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2026-12-31"
+    },
+    {
+      "sourceItemId": "lb-2026-12-31-night-ja",
+      "threadsPostId": "18187449070433955",
+      "bodyEn": "Japanese post lb-2026-12-31-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n今年の自分のゴルフに点数をつけるなら、\n100点満点で何点ですか。\n\nスコアが良かったかどうかだけでなく、\n楽しく回れたか、続けられたかも入れて大丈夫です。\n\n数字だけの返事も大歓迎。\n甘めの採点でも、辛口でも、どちらもいいと思います。\n来年はあと何点ほしいかも、ぜひ。\nよいお年をお迎えください。",
+      "pillar": "GOLF",
+      "category": "W1229_1231_NIGHT_JA",
+      "postedAt": "2026-12-31T11:36:09.811Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/52957389720",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2026-12-31"
     }
   ]
