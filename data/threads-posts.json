@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T12:01:18.601Z",
-  "count": 270,
+  "updatedAt": "2026-12-31T22:36:15.757Z",
+  "count": 271,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3708,6 +3708,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2026-12-31"
+    },
+    {
+      "sourceItemId": "lb-2027-01-01-morning-ja",
+      "threadsPostId": "18346769350275119",
+      "bodyEn": "Japanese post lb-2027-01-01-morning-ja, not posted in English.",
+      "bodyJa": "明けましておめでとうございます。\n\n今年のゴルフの目標、どちらで立てますか。\n\n・スコアや回数など、数字で決める\n・「楽しく回る」のように、言葉で決める\n\nはっきりした数字は励みになりますし、\nゆるやかな言葉は、長く続ける支えになります。\nまだ決めていない方は、今ここで仮の一つをどうぞ。\n今年もゴルフを楽しめる一年になりますように。",
+      "pillar": "GOLF",
+      "category": "W1229_0101_MORNING_JA",
+      "postedAt": "2026-12-31T22:36:15.755Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53049382011",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2027-01-01"
     }
   ]
 }
