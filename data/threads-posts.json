@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T11:36:14.086Z",
-  "count": 273,
+  "updatedAt": "2027-01-01T12:01:21.328Z",
+  "count": 274,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3748,6 +3748,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53132805540",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2027-01-01"
+    },
+    {
+      "sourceItemId": "lb-2027-01-01-night-en",
+      "threadsPostId": "17925934641537540",
+      "bodyEn": "If golf shows up in your first dream of the year, what happens?\n\nA hole in one. A long putt drops. A drive down the middle. Or just a happy walk with friends.\n\nIn Japan, the first dream of the year is called \"hatsuyume.\"\n\nWhat is yours?\n\nNo water hazards required.",
+      "bodyJa": "今年最初の夢にゴルフが出てきたら、何が起こりますか。ホールインワン、長いパットが入る、真ん中へのドライバー、仲間との楽しい散歩。日本では年の最初の夢を「初夢」と呼びます。あなたの夢は？池はなくてかまいません。",
+      "pillar": "GOLF",
+      "category": "W1229_0101_NIGHT_EN",
+      "postedAt": "2027-01-01T12:01:21.325Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53135407618",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2027-01-01"
     }
