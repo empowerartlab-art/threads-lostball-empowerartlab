@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T03:36:15.708Z",
-  "count": 272,
+  "updatedAt": "2027-01-01T11:36:14.086Z",
+  "count": 273,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3735,6 +3735,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53083036182",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2027-01-01"
+    },
+    {
+      "sourceItemId": "lb-2027-01-01-night-ja",
+      "threadsPostId": "17983063785176890",
+      "bodyEn": "Japanese post lb-2027-01-01-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n今夜の夢にゴルフが出てくるなら、\nどんな場面がいいですか。\n\n・ホールインワン\n・長いパットがカップイン\n・フェアウェイの真ん中へ快打\n・仲間と笑いながら歩いているだけ\n\n夢の中なら、池も林も気にしなくて大丈夫。\nあなたの見たい一場面を教えてください。\n正夢になったら、ぜひ報告してください。",
+      "pillar": "GOLF",
+      "category": "W1229_0101_NIGHT_JA",
+      "postedAt": "2027-01-01T11:36:14.084Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53132805540",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2027-01-01"
     }
   ]
