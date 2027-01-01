@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T22:36:15.757Z",
-  "count": 271,
+  "updatedAt": "2027-01-01T03:36:15.708Z",
+  "count": 272,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3721,6 +3721,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53049382011",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2027-01-01"
+    },
+    {
+      "sourceItemId": "lb-2027-01-01-noon-ja",
+      "threadsPostId": "18123904957812339",
+      "bodyEn": "Japanese post lb-2027-01-01-noon-ja, not posted in English.",
+      "bodyJa": "今年回るなら、どっち派ですか。\n\n・朝早いスタート\n・日が高くなってからのスタート\n\n早起きすれば、澄んだ空気の中で始められて、\n帰ってからの時間もゆったり使えます。\n遅めなら、体も気温も\n少し温まってから打てそうです。\n朝ごはんの楽しみ方も変わりそうですね。\nあなたの好みを教えてください。",
+      "pillar": "GOLF",
+      "category": "W1229_0101_NOON_JA",
+      "postedAt": "2027-01-01T03:36:15.706Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53083036182",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2027-01-01"
     }
   ]
