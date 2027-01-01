@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T12:01:21.328Z",
-  "count": 274,
+  "updatedAt": "2027-01-01T22:36:20.687Z",
+  "count": 275,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3764,6 +3764,20 @@
       "lang": "en",
       "slot": "night",
       "targetDate": "2027-01-01"
+    },
+    {
+      "sourceItemId": "lb-2027-01-02-morning-ja",
+      "threadsPostId": "18078857027498266",
+      "bodyEn": "Japanese post lb-2027-01-02-morning-ja, not posted in English.",
+      "bodyJa": "新年の初ラウンド、\n同じ組になるならどちらがいいですか。\n\n・気心の知れた、いつもの顔ぶれ\n・久しぶりの人や、初めての人\n\nいつもの仲間なら、\n去年の続きのように笑えます。\n新しい顔ぶれなら、\n今年の話がひとつ広がりそうです。\nカートの中の会話も、ずいぶん変わりますね。\n誘う側になる方の話も歓迎です。\nあなたはどちらですか。",
+      "pillar": "GOLF",
+      "category": "W1229_0102_MORNING_JA",
+      "postedAt": "2027-01-01T22:36:20.684Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53210250571",
+      "lang": "ja",
+      "slot": "morning",
+      "targetDate": "2027-01-02"
     }
   ]
 }
