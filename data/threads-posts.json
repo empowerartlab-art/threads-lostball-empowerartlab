@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T11:36:14.887Z",
-  "count": 277,
+  "updatedAt": "2027-01-02T12:01:18.244Z",
+  "count": 278,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3804,6 +3804,20 @@
       "mode": "live",
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53291720443",
       "lang": "ja",
+      "slot": "night",
+      "targetDate": "2027-01-02"
+    },
+    {
+      "sourceItemId": "lb-2027-01-02-night-en",
+      "threadsPostId": "18132119314922635",
+      "bodyEn": "New season, new goal.\n\nMine would be written on a scorecard: fewer putts, more fairways, or finishing with the same ball I started with.\n\nPick one and only one.\n\nWhich goes at the top of your card in 2027?\n\nSmall targets count too.\nEven a calm first tee shot would make a fine start.",
+      "bodyJa": "今年、一度は成功させたいことは何ですか。バーディー、いちばんの飛距離、池越え、3パットのない一日。目指す山は人それぞれです。ここに書いてください。大きくても小さくても、口に出すと練習が楽しくなるかもしれません。",
+      "pillar": "GOLF",
+      "category": "W1229_0102_NIGHT_EN",
+      "postedAt": "2027-01-02T12:01:18.241Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53294320607",
+      "lang": "en",
       "slot": "night",
       "targetDate": "2027-01-02"
     }
