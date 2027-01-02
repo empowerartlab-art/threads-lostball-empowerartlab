@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T22:36:20.687Z",
-  "count": 275,
+  "updatedAt": "2027-01-02T03:36:13.378Z",
+  "count": 276,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3777,6 +3777,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53210250571",
       "lang": "ja",
       "slot": "morning",
+      "targetDate": "2027-01-02"
+    },
+    {
+      "sourceItemId": "lb-2027-01-02-noon-ja",
+      "threadsPostId": "17960573703082893",
+      "bodyEn": "Japanese post lb-2027-01-02-noon-ja, not posted in English.",
+      "bodyJa": "自分がコンペの景品を選ぶ役なら、\nどちらのやり方にしますか。\n\n・いくつか並べて、当たった人に選んでもらう\n・順位ごとに、こちらで決めておく\n\n選べれば、好みに合わないことが減りそうです。\n決まっていれば、\n何が来るかのわくわくが残ります。\nやりやすいと思うほうを教えてください。\n受け取る側の気持ちで答えてもかまいません。",
+      "pillar": "GOLF",
+      "category": "W1229_0102_NOON_JA",
+      "postedAt": "2027-01-02T03:36:13.376Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53242856577",
+      "lang": "ja",
+      "slot": "noon",
       "targetDate": "2027-01-02"
     }
   ]
