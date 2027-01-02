@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T03:36:13.378Z",
-  "count": 276,
+  "updatedAt": "2027-01-02T11:36:14.887Z",
+  "count": 277,
   "_note": "投稿記録。Threadsへの投稿が実際に成功し、state保存(lib/threads-posts-store.mjs)まで成功した場合にのみ1件追記される。重複投稿防止(lib/duplicate-guard.mjs)の判定にも使用する。",
   "posts": [
     {
@@ -3791,6 +3791,20 @@
       "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53242856577",
       "lang": "ja",
       "slot": "noon",
+      "targetDate": "2027-01-02"
+    },
+    {
+      "sourceItemId": "lb-2027-01-02-night-ja",
+      "threadsPostId": "18108033281385242",
+      "bodyEn": "Japanese post lb-2027-01-02-night-ja, not posted in English.",
+      "bodyJa": "ゴルファーに聞きたい。\n\n今年、一度は出してみたいものは何ですか。\n\n・バーディー\n・ドラコンの旗\n・池越えの成功\n・3パットなしの一日\n\n人によって、狙う山の高さは違います。\n自分にとっての「やった」を、\nひとつ教えてください。\n言葉にしておくと、練習の楽しみも増えそうです。\n四つのほかの目標も歓迎です。",
+      "pillar": "GOLF",
+      "category": "W1229_0102_NIGHT_JA",
+      "postedAt": "2027-01-02T11:36:14.885Z",
+      "mode": "live",
+      "workflowRunUrl": "https://github.com/empowerartlab-art/threads-lostball-empowerartlab/actions/runs/53291720443",
+      "lang": "ja",
+      "slot": "night",
       "targetDate": "2027-01-02"
     }
   ]
